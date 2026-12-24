@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover why ALMANNAN DECOR is a thoughtful choice for POP, gypsum ceilings, wall moulding, WPC panels and interior finishing solutions.">
+    <meta name="theme-color" content="#022C22">
+    <title>Why Choose Us | ALMANNAN DECOR</title>
+
+    <!-- Existing site libraries and typography -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./assets/img/Almannan_Favicon+Logo.png">
+
+    <!-- Shared website stylesheet: keeps the original navbar/footer styling -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Page-specific styles -->
+    <link rel="stylesheet" href="./assets/css/why-us.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#022C22',
+                        'secondary-dark': '#064E3B',
+                        'accent': '#047857',
+                        'mint': '#34D399',
+                        'light-green': '#F0FDF4'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+
+<body class="antialiased">
+    <!-- SAME HEADER / NAVBAR STRUCTURE AS THE EXISTING INDEX PAGE -->
+    <header class="site-header sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <a href="index.html" class="brand-logo flex items-center gap-2 sm:gap-3">
+                <img src="./assets/img/Almannan_Favicon+Logo.png" alt="ALMANNAN DECOR Logo" class="navbar-logo">
+                <span class="brand-name">ALMANNAN <span>DECOR</span></span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8 nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="About_Us.html" class="nav-link">About</a>
+                <a href="Services.html" class="nav-link">Services</a>
+                <a href="Why_Us.html" class="nav-link active" aria-current="page">Why Us</a>
+                <a href="contact_us.html" class="nav-contact-btn">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+            </nav>
+
+            <button id="mobile-menu-button" class="mobile-menu-toggle md:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="mobile-navigation md:hidden" aria-label="Mobile navigation">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="About_Us.html" class="mobile-nav-link">About</a>
+            <a href="Services.html" class="mobile-nav-link">Services</a>
+            <a href="Why_Us.html" class="mobile-nav-link active" aria-current="page">Why Us</a>
+            <a href="contact_us.html" class="mobile-nav-contact">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+        </nav>
+    </header>
+
+    <!-- SAME FLOATING WHATSAPP BUTTON AS THE MAIN WEBSITE -->
+    <a href="https://wa.me/919545351156" id="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with ALMANNAN DECOR on WhatsApp">
+        <i class="fab fa-whatsapp text-white text-3xl"></i>
+    </a>
+
+    <main class="wu-page">
+        <!-- 01. HERO -->
+        <section class="wu-hero" id="home">
+            <div class="wu-hero__image" role="img" aria-label="Luxury contemporary interior with refined ceiling and wall detailing"></div>
+            <div class="wu-hero__shade"></div>
+            <div class="wu-hero__ornament wu-hero__ornament--one"></div>
+            <div class="wu-hero__ornament wu-hero__ornament--two"></div>
+
+            <div class="wu-container wu-hero__content">
+                <p class="wu-eyebrow" data-aos="fade-up"><span></span> WHY ALMANNAN DECOR</p>
+                <h1 data-aos="fade-up" data-aos-delay="100">Crafting Spaces.<br><em>Creating Experiences.</em></h1>
+                <p class="wu-hero__copy" data-aos="fade-up" data-aos-delay="200">
+                    Every space deserves thoughtful design, quality craftsmanship and attention to detail.
+                    Discover interior solutions shaped around your style, your space and your vision.
+                </p>
+                <div class="wu-hero__actions" data-aos="fade-up" data-aos-delay="300">
+                    <a href="Services.html" class="wu-btn wu-btn--light">Explore Our Services <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#wu-projects" class="wu-btn wu-btn--outline">View Design Gallery <i class="fa-regular fa-images"></i></a>
+                </div>
+                <div class="wu-hero__foot" data-aos="fade-up" data-aos-delay="400">
+                    <span><i class="fa-solid fa-ruler-combined"></i> Thoughtful planning</span>
+                    <i class="wu-hero__separator"></i>
+                    <span><i class="fa-solid fa-gem"></i> Detail-led finishing</span>
+                    <i class="wu-hero__separator"></i>
+                    <span><i class="fa-solid fa-house"></i> Spaces with character</span>
+                </div>
+            </div>
+            <a href="#wu-intro" class="wu-scroll-cue" aria-label="Scroll to discover"><span>SCROLL TO DISCOVER</span><i class="fa-solid fa-arrow-down"></i></a>
+            <span class="wu-hero__side-label">INTERIOR CRAFT / ALMANNAN DECOR</span>
+        </section>
+
+        <!-- 02. WHO WE ARE -->
+        <section class="wu-section wu-intro" id="wu-intro">
+            <div class="wu-container wu-intro__grid">
+                <div class="wu-intro__visual" data-aos="fade-right">
+                    <div class="wu-image-frame">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85"
+                             alt="Refined modern living room interior with carefully coordinated finishes" loading="lazy">
+                        <div class="wu-image-caption"><span>ALMANNAN DECOR</span><small>Precision · Creativity · Detail</small></div>
+                    </div>
+                    <div class="wu-intro__stamp"><span>DESIGN</span><strong>WITH<br>DETAIL</strong><i class="fa-solid fa-sparkles"></i></div>
+                </div>
+                <div class="wu-intro__content" data-aos="fade-left" data-aos-delay="100">
+                    <p class="wu-kicker">GET TO KNOW OUR APPROACH</p>
+                    <h2 class="wu-heading">More Than Decoration,<br><em>We Create Beautiful Spaces.</em></h2>
+                    <div class="wu-heading-line"></div>
+                    <p>ALMANNAN DECOR is dedicated to interior solutions that bring creativity, functionality and refined finishing together. From decorative ceilings to sophisticated wall treatments, we focus on details that help a space feel considered and complete.</p>
+                    <p>Our work covers POP and gypsum ceiling solutions, gypsum plaster, decorative wall moulding, WPC wall panels, partitions and customized interior requirements for residential and commercial spaces.</p>
+                    <p>Every project begins with understanding the space and the customer's expectations. We aim to make the process clear, practical and focused on the finish.</p>
+                    <a href="About_Us.html" class="wu-text-link">Discover Our Story <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. WHY CHOOSE US -->
+        <section class="wu-section wu-strengths" id="why-us">
+            <div class="wu-container">
+                <div class="wu-section-head" data-aos="fade-up">
+                    <p class="wu-kicker">THE ALMANNAN DIFFERENCE</p>
+                    <h2 class="wu-heading">Why Choose <em>ALMANNAN DECOR?</em></h2>
+                    <p>Good interior work is not only about how a space looks. It is also about planning, communication, workmanship and the details that bring everything together.</p>
+                    <div class="wu-heading-line"></div>
+                </div>
+
+                <div class="wu-strength-grid">
+                    <article class="wu-strength-card" data-aos="fade-up">
+                        <span class="wu-card-number">01</span><div class="wu-card-icon"><i class="fa-solid fa-hammer"></i></div>
+                        <h3>Quality Craftsmanship</h3><p>Careful workmanship and attention to detail across ceiling, wall and interior finishing work.</p>
+                    </article>
+                    <article class="wu-strength-card" data-aos="fade-up" data-aos-delay="70">
+                        <span class="wu-card-number">02</span><div class="wu-card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <h3>Creative Designs</h3><p>Modern, elegant and considered design ideas that complement the character of your space.</p>
+                    </article>
+                    <article class="wu-strength-card" data-aos="fade-up" data-aos-delay="140">
+                        <span class="wu-card-number">03</span><div class="wu-card-icon"><i class="fa-solid fa-gem"></i></div>
+                        <h3>Refined Finishing</h3><p>A focus on neat edges, balanced details and a polished overall appearance.</p>
+                    </article>
+                    <article class="wu-strength-card" data-aos="fade-up" data-aos-delay="210">
+                        <span class="wu-card-number">04</span><div class="wu-card-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Customer-Focused</h3><p>We listen to your requirements and keep your preferences at the centre of the discussion.</p>
+                    </article>
+                    <article class="wu-strength-card" data-aos="fade-up" data-aos-delay="280">
+                        <span class="wu-card-number">05</span><div class="wu-card-icon"><i class="fa-solid fa-shapes"></i></div>
+                        <h3>Customized Solutions</h3><p>Interior ideas and service options considered according to your space and design needs.</p>
+                    </article>
+                    <article class="wu-strength-card" data-aos="fade-up" data-aos-delay="350">
+                        <span class="wu-card-number">06</span><div class="wu-card-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                        <h3>Professional Approach</h3><p>A clear approach to understanding requirements, planning the work and reviewing the finish.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. EXPERTISE -->
+        <section class="wu-section wu-expertise" id="wu-expertise">
+            <div class="wu-container">
+                <div class="wu-section-head wu-section-head--light" data-aos="fade-up">
+                    <p class="wu-kicker">WHAT WE DO</p>
+                    <h2 class="wu-heading">Our Expertise,<br><em>Your Inspiration.</em></h2>
+                    <p>Explore interior services that bring texture, depth and character to your surroundings.</p>
+                    <div class="wu-heading-line"></div>
+                </div>
+                <div class="wu-expertise-grid">
+                    <a class="wu-expertise-card" href="Services.html" data-aos="zoom-in">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Modern interior ceiling and living room" loading="lazy">
+                        <span class="wu-expertise-card__shade"></span><span class="wu-expertise-card__content"><small>01 / CEILING</small><strong>POP &amp; Gypsum Ceiling</strong><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <a class="wu-expertise-card" href="Services.html" data-aos="zoom-in" data-aos-delay="70">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Minimal refined plaster wall finish" loading="lazy">
+                        <span class="wu-expertise-card__shade"></span><span class="wu-expertise-card__content"><small>02 / WALL FINISH</small><strong>Gypsum Plaster</strong><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <a class="wu-expertise-card" href="Classical-Wall-Architectural-Details.html" data-aos="zoom-in" data-aos-delay="140">
+                        <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=900&q=85" alt="Decorative wall detailing in a luxury interior" loading="lazy">
+                        <span class="wu-expertise-card__shade"></span><span class="wu-expertise-card__content"><small>03 / DETAILING</small><strong>Decorative Wall Moulding</strong><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <a class="wu-expertise-card" href="Wall-Paneling.html" data-aos="zoom-in" data-aos-delay="210">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Contemporary wall panel and timber interior finish" loading="lazy">
+                        <span class="wu-expertise-card__shade"></span><span class="wu-expertise-card__content"><small>04 / PANELS</small><strong>WPC Wall Panels</strong><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <a class="wu-expertise-card" href="Services.html" data-aos="zoom-in" data-aos-delay="280">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Open-plan interior with considered room divisions" loading="lazy">
+                        <span class="wu-expertise-card__shade"></span><span class="wu-expertise-card__content"><small>05 / SPACE</small><strong>Modern Wall Partitions</strong><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <a class="wu-expertise-card" href="contact_us.html" data-aos="zoom-in" data-aos-delay="350">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Custom contemporary residential interior" loading="lazy">
+                        <span class="wu-expertise-card__shade"></span><span class="wu-expertise-card__content"><small>06 / BESPOKE</small><strong>Customized Interior Solutions</strong><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                </div>
+                <div class="wu-center-action" data-aos="fade-up"><a href="Services.html" class="wu-btn wu-btn--mint">Explore All Services <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+        </section>
+
+        <!-- 05. IMAGE MARQUEE -->
+        <section class="wu-marquee-section" aria-label="Interior design image gallery marquee">
+            <div class="wu-marquee-heading" data-aos="fade-up"><span>DETAILS THAT INSPIRE</span><p>A moving glimpse of textures, spaces and design possibilities.</p></div>
+            <div class="wu-marquee wu-marquee--left" aria-hidden="true">
+                <div class="wu-marquee__track">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=650&q=80" alt="">
+                </div>
+            </div>
+            <div class="wu-marquee wu-marquee--right" aria-hidden="true">
+                <div class="wu-marquee__track">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=650&q=80" alt="">
+                    <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=650&q=80" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- 06. PROCESS -->
+        <section class="wu-section wu-process" id="wu-process">
+            <div class="wu-container">
+                <div class="wu-section-head" data-aos="fade-up">
+                    <p class="wu-kicker">A CLEAR WAY FORWARD</p>
+                    <h2 class="wu-heading">From Vision <em>to Reality.</em></h2>
+                    <p>Every project has its own needs. Our process is designed to keep the conversation, planning and execution clear.</p>
+                    <div class="wu-heading-line"></div>
+                </div>
+                <div class="wu-process-grid">
+                    <article class="wu-process-step" data-aos="fade-up"><span class="wu-process-step__number">01</span><div class="wu-process-step__icon"><i class="fa-solid fa-comments"></i></div><h3>Initial Consultation</h3><p>We understand your ideas, requirements, preferred style and the purpose of your space.</p></article>
+                    <article class="wu-process-step" data-aos="fade-up" data-aos-delay="100"><span class="wu-process-step__number">02</span><div class="wu-process-step__icon"><i class="fa-solid fa-compass-drafting"></i></div><h3>Planning &amp; Design</h3><p>We discuss suitable design directions, materials and practical considerations for the project.</p></article>
+                    <article class="wu-process-step" data-aos="fade-up" data-aos-delay="200"><span class="wu-process-step__number">03</span><div class="wu-process-step__icon"><i class="fa-solid fa-helmet-safety"></i></div><h3>Execution &amp; Installation</h3><p>The agreed work is carried out with attention to workmanship, alignment and finishing details.</p></article>
+                    <article class="wu-process-step" data-aos="fade-up" data-aos-delay="300"><span class="wu-process-step__number">04</span><div class="wu-process-step__icon"><i class="fa-solid fa-clipboard-check"></i></div><h3>Final Review</h3><p>We review the completed work and its visible details with the project requirements in mind.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07. DESIGN GALLERY / PROJECT INSPIRATION -->
+        <section class="wu-section wu-gallery" id="wu-projects">
+            <div class="wu-container">
+                <div class="wu-section-head" data-aos="fade-up">
+                    <p class="wu-kicker">VISUAL INSPIRATION</p>
+                    <h2 class="wu-heading">Spaces That <em>Spark Ideas.</em></h2>
+                    <p>Explore a selection of interior design references that reflect the styles, materials and details customers may consider for their spaces.</p>
+                    <div class="wu-heading-line"></div>
+                </div>
+                <div class="wu-gallery-grid">
+                    <figure class="wu-gallery-item wu-gallery-item--large" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Contemporary living room design inspiration" loading="lazy">
+                        <figcaption><span>01 / LIVING SPACES</span><strong>Comfort with Character</strong></figcaption>
+                    </figure>
+                    <figure class="wu-gallery-item" data-aos="fade-up" data-aos-delay="80">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Elegant interior lighting and ceiling inspiration" loading="lazy">
+                        <figcaption><span>02 / CEILING & LIGHT</span><strong>Layers of Light</strong></figcaption>
+                    </figure>
+                    <figure class="wu-gallery-item" data-aos="fade-up" data-aos-delay="160">
+                        <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=900&q=85" alt="Architectural wall detail inspiration" loading="lazy">
+                        <figcaption><span>03 / WALL DETAILS</span><strong>Details that Define</strong></figcaption>
+                    </figure>
+                    <figure class="wu-gallery-item" data-aos="fade-up" data-aos-delay="240">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Warm contemporary wall panel design inspiration" loading="lazy">
+                        <figcaption><span>04 / WALL PANELS</span><strong>Texture &amp; Depth</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="wu-gallery-note"><i class="fa-regular fa-circle-info"></i> These are design inspiration photographs, not representations of completed ALMANNAN DECOR projects.</p>
+            </div>
+        </section>
+
+        <!-- 08. COMMITMENT -->
+        <section class="wu-commitment">
+            <div class="wu-commitment__image"></div>
+            <div class="wu-commitment__overlay"></div>
+            <div class="wu-container wu-commitment__inner">
+                <div class="wu-commitment__copy" data-aos="fade-right">
+                    <p class="wu-kicker">OUR COMMITMENT</p>
+                    <h2 class="wu-heading wu-heading--light">Your Vision<br><em>Deserves Our Best.</em></h2>
+                    <p>Every project is an opportunity to create something meaningful. We are committed to understanding your vision and approaching each interior requirement with care, creativity and dedication.</p>
+                </div>
+                <div class="wu-commitment__points" data-aos="fade-left" data-aos-delay="120">
+                    <div><i class="fa-solid fa-magnifying-glass"></i><span><strong>Attention to Detail</strong><small>Care in the elements that complete a space.</small></span></div>
+                    <div><i class="fa-solid fa-lightbulb"></i><span><strong>Thoughtful Design</strong><small>Ideas shaped around your requirements.</small></span></div>
+                    <div><i class="fa-solid fa-award"></i><span><strong>Quality-Focused Work</strong><small>A focus on workmanship and finishing.</small></span></div>
+                    <div><i class="fa-solid fa-handshake-angle"></i><span><strong>Customer-Centric Approach</strong><small>Your preferences guide the discussion.</small></span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 09. FAQ -->
+        <section class="wu-section wu-faq" id="wu-faq">
+            <div class="wu-container wu-faq__layout">
+                <div class="wu-faq__intro" data-aos="fade-right">
+                    <p class="wu-kicker">GOOD TO KNOW</p>
+                    <h2 class="wu-heading">Frequently Asked <em>Questions.</em></h2>
+                    <p>Some helpful answers to common questions about our interior services and the first steps of a project.</p>
+                    <div class="wu-heading-line"></div>
+                    <a href="https://wa.me/919545351156?text=Assalamualaikum%20ALMANNAN%20DECOR%2C%20I%20have%20a%20question%20about%20your%20interior%20services." target="_blank" rel="noopener noreferrer" class="wu-text-link">Ask us on WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+                <div class="wu-faq-list" data-aos="fade-left" data-aos-delay="100">
+                    <article class="wu-faq-item is-open">
+                        <button class="wu-faq-question" aria-expanded="true"><span>What interior services does ALMANNAN DECOR provide?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>Our service range includes POP and gypsum ceiling work, gypsum plaster, decorative wall moulding, WPC wall panels, partitions and customized interior solutions. Contact us to discuss your specific requirement.</p></div>
+                    </article>
+                    <article class="wu-faq-item">
+                        <button class="wu-faq-question" aria-expanded="false"><span>Do you offer customized ceiling designs?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>Ceiling ideas can be discussed according to your room, preferred look, lighting plan and project requirements. Share your space details with us to begin the discussion.</p></div>
+                    </article>
+                    <article class="wu-faq-item">
+                        <button class="wu-faq-question" aria-expanded="false"><span>Do you provide POP and gypsum plaster work?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>Yes. POP-related work and gypsum plaster requirements are part of the services customers can enquire about. The suitable approach depends on the site and scope of work.</p></div>
+                    </article>
+                    <article class="wu-faq-item">
+                        <button class="wu-faq-question" aria-expanded="false"><span>Can I request a design according to my budget?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>Yes. Share your approximate budget, preferred style and project details so the available design and material options can be discussed.</p></div>
+                    </article>
+                    <article class="wu-faq-item">
+                        <button class="wu-faq-question" aria-expanded="false"><span>How can I get a quotation?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>Contact us with the service you need, project location, approximate measurements and reference photos if available. We can then discuss the next steps for your quotation.</p></div>
+                    </article>
+                    <article class="wu-faq-item">
+                        <button class="wu-faq-question" aria-expanded="false"><span>Do you handle residential and commercial projects?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>We welcome enquiries for residential and commercial interior requirements. Share the type of space and work you have in mind so we can understand your project.</p></div>
+                    </article>
+                    <article class="wu-faq-item">
+                        <button class="wu-faq-question" aria-expanded="false"><span>How can I contact ALMANNAN DECOR?</span><i class="fa-solid fa-plus"></i></button>
+                        <div class="wu-faq-answer"><p>You can call or WhatsApp us at +91 95453 51156, or use the enquiry form on our Contact page.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FINAL CTA (NO GET IN TOUCH SECTION / NO CONTACT FORM) -->
+        <section class="wu-final-cta">
+            <div class="wu-final-cta__pattern"></div>
+            <div class="wu-container wu-final-cta__inner" data-aos="zoom-in">
+                <p class="wu-kicker">LET'S CREATE SOMETHING BEAUTIFUL</p>
+                <h2>Ready to Transform<br><em>Your Space?</em></h2>
+                <p>Let's bring your interior ideas to life with thoughtful design and quality-focused craftsmanship.</p>
+                <div class="wu-final-cta__actions">
+                    <a href="Services.html" class="wu-btn wu-btn--white">Explore Our Services <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="https://wa.me/919545351156?text=Assalamualaikum%20ALMANNAN%20DECOR%2C%20I%20would%20like%20to%20discuss%20an%20interior%20project." target="_blank" rel="noopener noreferrer" class="wu-btn wu-btn--outline"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SAME PREMIUM FOOTER STRUCTURE AS THE EXISTING INDEX PAGE -->
+    <footer id="footer" class="relative overflow-hidden bg-[#022C22] text-white pt-16 md:pt-20" data-aos="fade-up">
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute -top-32 -left-32 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-green-400/10 rounded-full blur-3xl"></div>
+            <div class="absolute inset-0 opacity-[0.035]" style="background-image: radial-gradient(#A7F3D0 1px, transparent 1px); background-size: 28px 28px;"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Original footer top CTA -->
+            <div class="relative overflow-hidden rounded-3xl border border-emerald-300/20 bg-gradient-to-r from-[#064E3B] to-[#047857] p-7 md:p-10 mb-16 shadow-2xl" data-aos="fade-up">
+                <div class="absolute -right-10 -top-16 w-56 h-56 rounded-full border border-white/10"></div>
+                <div class="absolute -right-4 -top-10 w-40 h-40 rounded-full border border-white/10"></div>
+                <div class="relative flex flex-col md:flex-row items-center justify-between gap-7">
+                    <div class="text-center md:text-left">
+                        <span class="text-green-200 text-xs md:text-sm font-bold uppercase tracking-[0.2em]">Let's Create Something Beautiful</span>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mt-3 mb-3">Ready to Transform Your Space?</h2>
+                        <p class="text-sm md:text-base text-green-50 max-w-xl leading-relaxed">Let's bring your interior vision to life with thoughtful designs, quality materials and expert craftsmanship.</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                        <a href="contact_us.html" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#022C22] font-bold hover:bg-green-100 hover:scale-105 transition duration-300 shadow-lg">Book a Site Visit <i class="fas fa-arrow-right"></i></a>
+                        <a href="https://wa.me/919545351156" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border border-white/40 text-white font-bold hover:bg-white/10 transition duration-300"><i class="fab fa-whatsapp text-lg"></i> WhatsApp Us</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Original footer grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14">
+                <div class="lg:col-span-4 text-center sm:text-left" data-aos="fade-up">
+                    <a href="index.html" class="inline-block text-2xl md:text-3xl font-extrabold tracking-wide text-white">ALMANNAN <span class="text-emerald-300">DECOR</span></a>
+                    <div class="w-16 h-1 bg-emerald-400 rounded-full mt-4 mb-5 mx-auto sm:mx-0"></div>
+                    <p class="text-sm text-green-100/80 leading-7 max-w-sm mx-auto sm:mx-0">Creating beautiful interiors through expert POP craftsmanship, false ceiling designs, decorative wall panels and customized interior finishing solutions.</p>
+                    <p class="mt-5 text-sm text-emerald-200 font-semibold tracking-wide">Craftsmanship That Defines Your Space.</p>
+                    <div class="flex justify-center sm:justify-start items-center gap-3 mt-7">
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/919545351156" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:almannan.decor@gmail.com" aria-label="Email" class="footer-social"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 text-center sm:text-left" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="About_Us.html">About Us</a></li>
+                        <li><a href="Services.html">Our Services</a></li>
+                        <li><a href="Why_Us.html">Why Choose Us</a></li>
+                        <li><a href="Projects.html">Our Projects</a></li>
+                        <li><a href="contact_us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 text-center sm:text-left" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="footer-heading">Explore Services</h3>
+                    <ul class="footer-list">
+                        <li><a href="ceiling-services.html">Ceiling Services</a></li>
+                        <li><a href="wall-surface-services.html">Wall &amp; Surface Services</a></li>
+                        <li><a href="panels-partitions.html">Panels &amp; Partitions</a></li>
+                        <li><a href="cutting-groove-light-work.html">Cutting, Groove &amp; Light Work</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 text-center sm:text-left" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="footer-heading">Get In Touch</h3>
+                    <div class="space-y-5 mt-6">
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+                            <span class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <div><p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Our Location</p><p class="text-sm text-green-50 mt-1">Aurangabad, Maharashtra, India</p></div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+                            <span class="footer-contact-icon"><i class="fas fa-phone-alt"></i></span>
+                            <div><p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Call Us</p><a href="tel:+919545351156" class="text-sm text-green-50 mt-1 inline-block hover:text-emerald-300">+91 95453 51156</a></div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+                            <span class="footer-contact-icon"><i class="fas fa-envelope"></i></span>
+                            <div><p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Email Us</p><a href="mailto:almannan.decor@gmail.com" class="text-sm text-green-50 mt-1 inline-block break-all hover:text-emerald-300">almannan.decor@gmail.com</a></div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+                            <span class="footer-contact-icon"><i class="far fa-clock"></i></span>
+                            <div><p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Working Hours</p><p class="text-sm text-green-50 mt-1">Monday – Saturday</p><p class="text-sm text-green-100/70">9:00 AM – 7:00 PM</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Original footer trust strip -->
+            <div class="border-t border-emerald-100/15 border-b border-emerald-100/15 py-7">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+                    <div class="flex items-center justify-center gap-3"><i class="fas fa-wallet text-emerald-300 text-xl"></i><span class="text-sm font-semibold text-green-50">Transparent Pricing</span></div>
+                    <div class="flex items-center justify-center gap-3"><i class="fas fa-file-invoice text-emerald-300 text-xl"></i><span class="text-sm font-semibold text-green-50">Written Quotation</span></div>
+                    <div class="flex items-center justify-center gap-3"><i class="fas fa-calendar-check text-emerald-300 text-xl"></i><span class="text-sm font-semibold text-green-50">Timely Execution</span></div>
+                </div>
+            </div>
+
+            <!-- Original copyright bar -->
+            <div class="py-7 flex flex-col md:flex-row justify-between items-center gap-5 text-center md:text-left">
+                <p class="text-xs md:text-sm text-green-100/60">&copy; <span id="current-year"></span> <span class="font-bold text-white">ALMANNAN DECOR.</span> All Rights Reserved.</p>
+                <div class="flex flex-wrap justify-center items-center gap-5 text-xs md:text-sm">
+                        <a href="https://syedsaqueeb.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-green-100/70 hover:text-emerald-300 transition
+                            flex items-center gap-2">
+                        <i class="fas fa-code text-emerald-300"></i>
+                        Designed & Developed by Syed Saqueeb
+                        <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/index.js"></script>
+    <script src="./assets/js/why-us.js"></script>
+</body>
+</html>

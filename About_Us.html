@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ALMANNAN DECOR</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Load Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Load Font Awesome for Icons and Social Media -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- AOS for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Lightbox for Portfolio -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <!-- Swiper for Testimonials Carousel -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="icon" type="image/png" href="./assets/img/Almannan_Favicon+Logo.png"/>
+    <!-- Use Poppins for body and Cinzel for headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="./assets/css/about.css">
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Tailwind Configuration for Custom Colors -->
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'primary-dark': '#022C22',
+                    'secondary-light': '#FFFFFF',
+                    'accent': '#047857',
+                    'silver': '#D1FAE5',
+                    'text-dark': '#022C22',
+                    'emerald-deep': '#064E3B',
+                    'emerald-light': '#34D399',
+                    'mint-light': '#A7F3D0',
+                },
+            }
+        }
+    }
+</script>
+
+    <!-- Header & Navigation -->
+
+<!-- HEADER & NAVIGATION -->
+<header class="site-header sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
+                py-3 flex justify-between items-center">
+
+        <!-- Logo + Brand Name -->
+        <a href="index.html"
+           class="brand-logo flex items-center gap-2 sm:gap-3">
+
+            <img src="./assets/img/Almannan_Favicon+Logo.png"
+                 alt="ALMANNAN DECOR Logo"
+                 class="navbar-logo">
+
+            <span class="brand-name">
+                ALMANNAN
+                <span>DECOR</span>
+            </span>
+
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8 nav-links">
+
+            <a href="index.html" class="nav-link">Home</a>
+
+            <a href="About_Us.html" class="nav-link active">About</a>
+
+            <a href="Services.html" class="nav-link">Services</a>
+
+            <a href="Why_Us.html" class="nav-link">Why Choose Us</a>
+
+            <a href="Projects.html" class="nav-link">Projects</a>
+
+            <a href="contact_us.html" class="nav-contact-btn">
+                Contact Us
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-button"
+                class="mobile-menu-toggle md:hidden"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-menu" class="mobile-navigation md:hidden">
+
+        <a href="index.html" class="mobile-nav-link">Home</a>
+
+        <a href="About_Us.html" class="mobile-nav-link">About</a>
+
+        <a href="Services.html" class="mobile-nav-link">Services</a>
+
+        <a href="Why_Us.html" class="mobile-nav-link">Why Choose Us</a>
+
+        <a href="Projects.html" class="mobile-nav-link">Projects</a>
+
+        <a href="contact_us.html" class="mobile-nav-contact">
+            Contact Us
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </nav>
+
+</header>
+
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919545351156" id="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp text-white text-3xl"></i>
+    </a>
+
+<!-- About Page Hero Section -->
+<section
+    id="hero-about"
+    class="relative overflow-hidden bg-gradient-hero pt-24 pb-24 md:pt-36 md:pb-36 parallax"
+    data-aos="fade-up"
+    style="background-image: url('./assets/img/About.page-Hero\ section\ _img.png'); background-size: cover; background-position: center;"
+>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Dark Green Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#022C22]/95 via-[#022C22]/75 to-[#064E3B]/45 z-[1]"></div>
+
+    <!-- Decorative Glow -->
+    <div class="absolute top-10 right-10 w-64 h-64 bg-emerald-400/20 rounded-full blur-[100px] z-[1]"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-[100px] z-[1]"></div>
+
+    <!-- Hero Content -->
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
+
+        <div class="max-w-3xl mx-auto md:mx-0 text-center md:text-left">
+
+            <!-- Small Label -->
+            <div
+                class="inline-flex items-center gap-2 px-4 py-2 mb-6 rounded-full border border-emerald-300/40 bg-emerald-400/10 backdrop-blur-md"
+                data-aos="fade-down"
+                data-aos-delay="200"
+            >
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="text-emerald-200 text-xs sm:text-sm font-semibold tracking-[2px] uppercase">
+                    About ALMANNAN DECOR
+                </span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1
+                class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-white mb-6"
+                data-aos="fade-up"
+                data-aos-delay="300"
+            >
+                Designing Spaces.
+                <span class="block text-emerald-300">
+                    Defining Elegance.
+                </span>
+            </h1>
+
+            <!-- Description -->
+            <p
+                class="text-base sm:text-lg md:text-xl text-emerald-50/90 leading-relaxed max-w-2xl mx-auto md:mx-0 mb-9"
+                data-aos="fade-up"
+                data-aos-delay="500"
+            >
+                At ALMANNAN DECOR, we believe every space deserves a unique identity.
+                Through thoughtful designs, quality craftsmanship and attention to
+                detail, we transform ordinary interiors into beautiful spaces.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div
+                class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4"
+                data-aos="fade-up"
+                data-aos-delay="700"
+            >
+                <a
+                    href="#our-journey"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-emerald-400 text-[#022C22] font-bold text-base shadow-lg shadow-emerald-900/30 hover:bg-white hover:-translate-y-1 transition-all duration-300"
+                >
+                    Discover Our Story
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a
+                    href="contact_us.html"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border border-emerald-200/60 text-white font-semibold text-base backdrop-blur-sm hover:bg-white hover:text-[#022C22] transition-all duration-300"
+                >
+                    Let's Talk
+                    <i class="fas fa-comments"></i>
+                </a>
+            </div>
+
+            <!-- Bottom Highlights -->
+            <div
+                class="flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3 mt-10 pt-7 border-t border-white/20"
+                data-aos="fade-up"
+                data-aos-delay="900"
+            >
+                <span class="flex items-center gap-2 text-sm text-emerald-50">
+                    <i class="fas fa-check-circle text-emerald-300"></i>
+                    Quality Craftsmanship
+                </span>
+
+                <span class="flex items-center gap-2 text-sm text-emerald-50">
+                    <i class="fas fa-check-circle text-emerald-300"></i>
+                    Thoughtful Designs
+                </span>
+
+                <span class="flex items-center gap-2 text-sm text-emerald-50">
+                    <i class="fas fa-check-circle text-emerald-300"></i>
+                    Trusted Execution
+                </span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+   
+<!-- Our Journey / Company Story Section -->
+<section
+    id="our-journey"
+    class="relative overflow-hidden py-20 md:py-28 bg-gradient-section"
+    data-aos="fade-up"
+>
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+
+        <!-- Section Heading -->
+        <div class="max-w-3xl mx-auto text-center mb-14 md:mb-20">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2 mb-5 rounded-full bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                <i class="fas fa-building"></i>
+                Who We Are
+            </span>
+
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#022C22] leading-tight mb-5">
+                Our Journey of
+                <span class="text-[#047857]">Growth & Excellence</span>
+            </h2>
+
+            <p class="text-gray-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+                Built on craftsmanship, strengthened by experience and driven
+                by a commitment to quality, our journey reflects our passion
+                for creating better interior spaces.
+            </p>
+
+            <div class="w-20 h-1 bg-[#047857] rounded-full mx-auto mt-7"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+            <!-- Image Column -->
+            <div class="relative reveal" data-aos="zoom-in">
+
+                <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-emerald-500 rounded-tl-2xl"></div>
+
+                <div class="relative z-10 overflow-hidden rounded-2xl shadow-2xl border border-emerald-100">
+                    <img
+                        src="./assets/img/Our Story.png"
+                        alt="ALMANNAN DECOR - Our Company Journey"
+                        class="w-full h-[350px] sm:h-[450px] lg:h-[540px] object-cover portfolio-img"
+                        loading="lazy"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x800/064E3B/FFFFFF?text=ALMANNAN+DECOR';"
+                    >
+                </div>
+
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-emerald-500 rounded-br-2xl"></div>
+
+                <!-- Experience Highlight -->
+                <div class="absolute z-20 bottom-5 left-5 sm:bottom-8 sm:left-8 bg-[#022C22] text-white px-5 py-4 sm:px-7 sm:py-5 rounded-xl shadow-xl">
+                    <p class="text-3xl sm:text-4xl font-extrabold text-emerald-300">
+                        2010
+                    </p>
+                    <p class="text-xs sm:text-sm text-emerald-50 font-medium tracking-wide mt-1">
+                        Our Beginning
+                    </p>
+                </div>
+            </div>
+
+            <!-- Company Story -->
+            <div class="reveal" data-aos="fade-left" data-aos-delay="200">
+
+                <span class="text-[#047857] text-sm font-bold uppercase tracking-[2px]">
+                    Our Story
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#022C22] leading-tight mt-3 mb-6">
+                    Creating Interiors That Reflect Quality and Character
+                </h3>
+
+                <p class="text-gray-600 text-base sm:text-lg leading-relaxed mb-5">
+                    Established in 2010 in Aurangabad, Maharashtra,
+                    ALMANNAN DECOR began with a clear vision — to deliver
+                    quality interior finishing solutions through skilled
+                    workmanship, thoughtful planning and attention to detail.
+                </p>
+
+                <p class="text-gray-600 text-base sm:text-lg leading-relaxed mb-7">
+                    Over the years, we have continued to evolve with changing
+                    design preferences and project requirements. From POP and
+                    gypsum work to modern ceiling designs, wall panels and
+                    partition solutions, our focus remains on delivering
+                    dependable workmanship and well-finished spaces.
+                </p>
+
+                <!-- Core Values -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-9">
+
+                    <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition">
+                        <div class="w-11 h-11 shrink-0 rounded-lg bg-emerald-100 flex items-center justify-center text-[#047857]">
+                            <i class="fas fa-gem text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#022C22] mb-1">Quality Craftsmanship</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">
+                                Attention to detail in every stage of execution.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition">
+                        <div class="w-11 h-11 shrink-0 rounded-lg bg-emerald-100 flex items-center justify-center text-[#047857]">
+                            <i class="fas fa-lightbulb text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#022C22] mb-1">Modern Solutions</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">
+                                Designs aligned with evolving interior trends.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition">
+                        <div class="w-11 h-11 shrink-0 rounded-lg bg-emerald-100 flex items-center justify-center text-[#047857]">
+                            <i class="fas fa-handshake text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#022C22] mb-1">Client Commitment</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">
+                                Clear communication and dependable service.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition">
+                        <div class="w-11 h-11 shrink-0 rounded-lg bg-emerald-100 flex items-center justify-center text-[#047857]">
+                            <i class="fas fa-tools text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#022C22] mb-1">Skilled Execution</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">
+                                Practical expertise and careful project delivery.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CTA -->
+                <a
+                    href="contact_us.html"
+                    class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-[#047857] text-white font-bold rounded-full shadow-lg hover:bg-[#022C22] hover:-translate-y-1 transition-all duration-300"
+                >
+                    Work With Us
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Company Timeline -->
+        <div class="mt-24 md:mt-32">
+
+            <div class="text-center mb-12">
+                <span class="text-[#047857] text-sm font-bold uppercase tracking-[2px]">
+                    Our Progress
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#022C22] mt-3">
+                    Milestones Along the Way
+                </h3>
+
+                <p class="text-gray-500 mt-3 max-w-xl mx-auto">
+                    Every stage represents our continued commitment to
+                    improving our services and workmanship.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                <!-- Milestone 1 -->
+                <div class="relative bg-white p-6 sm:p-7 rounded-2xl border border-emerald-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-emerald-100 text-[#047857] text-xl mb-5">
+                        <i class="fas fa-flag"></i>
+                    </div>
+
+                    <span class="text-3xl font-extrabold text-[#047857]">2010</span>
+
+                    <h4 class="text-lg font-bold text-[#022C22] mt-2 mb-2">
+                        The Beginning
+                    </h4>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        ALMANNAN DECOR began its journey in Aurangabad with
+                        a focus on POP and interior finishing work.
+                    </p>
+                </div>
+
+                <!-- Milestone 2 -->
+                <div class="relative bg-white p-6 sm:p-7 rounded-2xl border border-emerald-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-emerald-100 text-[#047857] text-xl mb-5">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+
+                    <span class="text-3xl font-extrabold text-[#047857]">2015</span>
+
+                    <h4 class="text-lg font-bold text-[#022C22] mt-2 mb-2">
+                        Expanding Services
+                    </h4>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        Expanded service capabilities across gypsum,
+                        ceiling and panel solutions.
+                    </p>
+                </div>
+
+                <!-- Milestone 3 -->
+                <div class="relative bg-white p-6 sm:p-7 rounded-2xl border border-emerald-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-emerald-100 text-[#047857] text-xl mb-5">
+                        <i class="fas fa-building"></i>
+                    </div>
+
+                    <span class="text-3xl font-extrabold text-[#047857]">2020</span>
+
+                    <h4 class="text-lg font-bold text-[#022C22] mt-2 mb-2">
+                        Growing Experience
+                    </h4>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        Continued developing project experience and
+                        adapting to evolving interior requirements.
+                    </p>
+                </div>
+
+                <!-- Milestone 4 -->
+                <div class="relative bg-[#022C22] p-6 sm:p-7 rounded-2xl border border-[#064E3B] shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-emerald-400/15 text-emerald-300 text-xl mb-5">
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <span class="text-3xl font-extrabold text-emerald-300">2025</span>
+
+                    <h4 class="text-lg font-bold text-white mt-2 mb-2">
+                        15 Years of Journey
+                    </h4>
+
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        Marking 15 years of continuous learning,
+                        craftsmanship and commitment to quality.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Our Services Section - Enhanced with Alternating Layouts -->
+
+<!-- ==========================================
+     ALMANNAN DECOR - OUR CORE SERVICES
+     Forest Green + Emerald + White Theme
+=========================================== -->
+
+<section id="services" class="relative overflow-hidden py-20 md:py-28 bg-gradient-section">
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+
+        <!-- SECTION HEADER -->
+        <div class="max-w-3xl mx-auto text-center mb-16 md:mb-20" data-aos="fade-up">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2 mb-5 rounded-full bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                <i class="fas fa-layer-group"></i>
+                What We Offer
+            </span>
+
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#022C22] leading-tight mb-5">
+                Our Core
+                <span class="text-[#047857]">Services</span>
+            </h2>
+
+            <p class="text-base sm:text-lg text-gray-600 leading-relaxed">
+                From contemporary ceiling designs to practical partition
+                solutions, ALMANNAN DECOR provides interior finishing
+                services focused on quality, functionality and detail.
+            </p>
+
+            <div class="w-20 h-1 bg-[#047857] rounded-full mx-auto mt-7"></div>
+
+        </div>
+
+
+        <!-- ==================================
+             SERVICE 01 - GYPSUM SHEET CEILING
+        =================================== -->
+
+        <article id="service-01"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/img6.jpeg"
+                        alt="Gypsum Sheet False Ceiling"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 01
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div>
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Ceiling Solutions
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Gypsum Sheet False Ceiling
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Transform your space with lightweight gypsum sheet false
+                    ceilings. Suitable for residential and commercial
+                    interiors, these ceilings offer design flexibility,
+                    clean finishes and opportunities for integrated lighting.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        High durability and easy customization
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Efficient installation with planned execution
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable for residential and commercial interiors
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 02 - GYPSUM PARTITION
+        =================================== -->
+
+        <article id="service-02"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group lg:order-2">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/Gypsum Sheet Partition.png"
+                        alt="Gypsum Sheet Partition"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 02
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div class="lg:order-1">
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Partition Solutions
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Gypsum Sheet Partition
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Create functional divisions within your interiors using
+                    gypsum sheet partitions. These versatile wall systems
+                    help organize spaces while maintaining a clean and
+                    contemporary appearance.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Flexible space division and layout planning
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Lightweight partition construction
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable for homes, offices and retail spaces
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 03 - POP FALSE CEILING
+        =================================== -->
+
+        <article id="service-03"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/img1.jpeg"
+                        alt="POP Sheet False Ceiling"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 03
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div>
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Decorative Ceiling Designs
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    POP Sheet False Ceiling
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Elevate your interiors with Plaster of Paris (POP)
+                    false ceiling designs. From decorative patterns to
+                    customized ceiling details, POP solutions bring
+                    character and visual appeal to interior spaces.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Customizable patterns and decorative details
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Smooth, paintable surface finishes
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Traditional detailing with modern design appeal
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 04 - AEROCON PARTITION
+        =================================== -->
+
+        <article id="service-04"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group lg:order-2">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/Aerocon Partition.png"
+                        alt="Aerocon Partition"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 04
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div class="lg:order-1">
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Modern Wall Systems
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Aerocon Partition
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Create practical interior divisions with Aerocon
+                    partition solutions. These lightweight panel systems
+                    offer an alternative for projects that require
+                    efficient space planning and dependable construction.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Lightweight partitioning solution
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Thermal and acoustic performance depends on the selected system
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable for selected residential and commercial projects
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 05 - CLASSIC CEILING
+        =================================== -->
+
+        <article id="service-05"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/Classic Ceiling,.png"
+                        alt="Classic Ceiling Design"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 05
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div>
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Classic Interior Finishes
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Classic Ceiling
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Bring timeless character to your interiors with classic
+                    ceiling designs. Decorative mouldings, cornices and
+                    ceiling details create distinctive architectural
+                    features for traditional and elegant spaces.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Decorative mouldings and detailing
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Options for coordinated lighting integration
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable for classic and contemporary interiors
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 06 - CEMENT SHEET PARTITION
+        =================================== -->
+
+        <article id="service-06"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group lg:order-2">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/Cement Sheet Partition img.jpg"
+                        alt="Cement Sheet Partition"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 06
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div class="lg:order-1">
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Durable Partition Systems
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Cement Sheet Partition
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Build functional partitions using cement sheet
+                    solutions selected for project requirements.
+                    These systems can be considered for areas where
+                    moisture resistance and durable surface finishes
+                    are important.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable cement sheet options for different applications
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Durable partition construction
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Options for selected wet-area and exterior applications
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 07 - REED CEILING
+        =================================== -->
+
+        <article id="service-07"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/Reed Ceiling 2x2 Design).png"
+                        alt="Reed Ceiling 2x2 Design"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 07
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div>
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Natural Ceiling Designs
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Reed Ceiling 2x2
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Add natural texture and warmth to interior spaces with
+                    reed ceiling tiles arranged in a standard 2x2 grid.
+                    Their distinctive appearance makes them an option
+                    for interiors seeking an organic design element.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Natural textured ceiling appearance
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Standard 2x2 grid arrangement
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Complements nature-inspired interior themes
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 09 - GYPSUM PUNNING
+        =================================== -->
+
+        <article id="service-09"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center mb-12 md:mb-16 p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group lg:order-2">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/Gypsum Punning.jpg"
+                        alt="Gypsum Punning Wall Finish"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 09
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div class="lg:order-1">
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Wall Finishing Solutions
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    Gypsum Punning
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Achieve smooth and refined wall surfaces with gypsum
+                    punning. This finishing process helps prepare walls
+                    for subsequent decorative treatments and painting,
+                    creating a clean foundation for interior finishes.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Smooth and even wall surface preparation
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable base for painting and selected wall finishes
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Refined finish for interior walls
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- ==================================
+             SERVICE 10 - POP WALL DESIGN
+        =================================== -->
+
+        <article id="service-10"
+            class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center p-5 sm:p-7 lg:p-9 bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all duration-500"
+            data-aos="fade-up">
+
+            <!-- Image -->
+            <div class="relative group">
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./assets/img/POP Wall Design.png"
+                        alt="Decorative POP Wall Design"
+                        loading="lazy"
+                        class="w-full h-[270px] sm:h-[380px] lg:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <span class="absolute top-4 left-4 bg-[#022C22] text-white text-sm font-bold px-4 py-2 rounded-lg shadow-lg">
+                    SERVICE 10
+                </span>
+            </div>
+
+            <!-- Content -->
+            <div>
+                <span class="text-[#047857] text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Decorative Wall Solutions
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#022C22] mt-3 mb-5">
+                    POP Wall Design
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed mb-5">
+                    Elevate your interiors with custom POP (Plaster of Paris)
+                    wall designs that bring depth, elegance and personality
+                    to your space. From geometric patterns to decorative
+                    details, these designs complement modern and classic interiors.
+                </p>
+
+                <p class="text-gray-600 leading-relaxed mb-7">
+                    Carefully planned wall features can enhance visual
+                    balance and complement lighting, furniture and other
+                    interior elements in living rooms, bedrooms, offices
+                    and commercial spaces.
+                </p>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Custom-designed patterns for different spaces
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Ideal for feature walls and decorative panels
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Smooth finishes and lighting integration options
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <i class="fas fa-check-circle text-[#047857] mt-1"></i>
+                        Suitable for residential and commercial interiors
+                    </li>
+                </ul>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#047857] text-white font-bold hover:bg-[#022C22] transition-all duration-300">
+                    Enquire Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+
+
+        <!-- BOTTOM CTA -->
+        <div class="relative overflow-hidden mt-16 md:mt-20 p-8 sm:p-12 rounded-3xl bg-[#022C22] text-center shadow-xl"
+            data-aos="fade-up">
+
+            <div class="absolute -top-20 -right-20 w-64 h-64 bg-emerald-400/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-emerald-400/10 rounded-full blur-3xl"></div>
+
+            <div class="relative z-10">
+                <span class="text-emerald-300 text-xs sm:text-sm font-bold uppercase tracking-[2px]">
+                    Let's Create Something Beautiful
+                </span>
+
+                <h3 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mt-4 mb-5">
+                    Planning Your Next Interior Project?
+                </h3>
+
+                <p class="text-emerald-100/80 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+                    Discuss your requirements with ALMANNAN DECOR and
+                    explore interior solutions suited to your space.
+                </p>
+
+                <a href="contact_us.html"
+                    class="inline-flex items-center gap-3 px-8 py-3.5 rounded-full bg-emerald-400 text-[#022C22] font-bold hover:bg-white transition-all duration-300 shadow-lg">
+                    Get In Touch
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+   
+<!-- Mission, Vision & Customer Trust Section -->
+<section id="our-promise" class="py-20 md:py-28 bg-white relative overflow-hidden">
+
+    <!-- Background Decoration -->
+    <div class="absolute top-0 left-0 w-72 h-72 bg-emerald-50 rounded-full blur-3xl opacity-60 -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="absolute bottom-0 right-0 w-72 h-72 bg-green-50 rounded-full blur-3xl opacity-60 translate-x-1/2 translate-y-1/2"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+        <!-- Section Heading -->
+        <div class="text-center max-w-3xl mx-auto mb-14" data-aos="fade-up">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-800 text-sm font-bold tracking-wide mb-5">
+                <i class="fa-solid fa-handshake"></i>
+                BUILT ON TRUST & QUALITY
+            </span>
+
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-primary-dark mb-5 leading-tight">
+                Your Space Deserves
+                <span class="text-accent">Our Best.</span>
+            </h2>
+
+            <p class="text-base md:text-lg text-gray-600 leading-relaxed">
+                Choosing an interior contractor is an important decision. At ALMANNAN DECOR,
+                we believe every project deserves honest communication, careful workmanship
+                and a commitment to delivering what has been agreed upon.
+            </p>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-16">
+
+            <!-- Mission -->
+            <div class="group p-8 md:p-10 bg-gradient-to-br from-emerald-50 to-white border border-emerald-100 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                 data-aos="fade-up" data-aos-delay="100">
+
+                <div class="w-16 h-16 flex items-center justify-center bg-emerald-800 rounded-2xl mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-solid fa-bullseye text-3xl text-white"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-primary-dark mb-4">
+                    Our Mission
+                </h3>
+
+                <p class="text-gray-600 leading-8">
+                    To transform ordinary spaces into beautiful, functional and
+                    comfortable environments through thoughtful designs, quality
+                    materials and skilled craftsmanship. We aim to understand every
+                    customer's needs and deliver work that reflects their expectations,
+                    preferences and budget.
+                </p>
+
+                <div class="mt-7 flex items-center gap-3 text-emerald-800 font-semibold text-sm">
+                    <i class="fa-solid fa-check-circle"></i>
+                    Customer satisfaction at every step
+                </div>
+            </div>
+
+            <!-- Vision -->
+            <div class="group p-8 md:p-10 bg-gradient-to-br from-green-50 to-white border border-green-100 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                 data-aos="fade-up" data-aos-delay="200">
+
+                <div class="w-16 h-16 flex items-center justify-center bg-emerald-800 rounded-2xl mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-solid fa-eye text-3xl text-white"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-primary-dark mb-4">
+                    Our Vision
+                </h3>
+
+                <p class="text-gray-600 leading-8">
+                    To become a trusted name in interior finishing and ceiling solutions
+                    by consistently focusing on quality, reliability and customer relationships.
+                    We aspire to create spaces that look beautiful, serve their purpose
+                    and leave our customers confident in their choice.
+                </p>
+
+                <div class="mt-7 flex items-center gap-3 text-emerald-800 font-semibold text-sm">
+                    <i class="fa-solid fa-check-circle"></i>
+                    Building trust through every project
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer Promise Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-10" data-aos="fade-up">
+
+            <span class="text-emerald-700 font-bold uppercase tracking-widest text-xs">
+                THE ALMANNAN COMMITMENT
+            </span>
+
+            <h3 class="text-3xl md:text-4xl font-extrabold text-primary-dark mt-3 mb-4">
+                What You Can Expect From Us
+            </h3>
+
+            <p class="text-gray-600 leading-relaxed">
+                We want you to feel informed, comfortable and confident
+                throughout your project — from the first discussion to completion.
+            </p>
+        </div>
+
+        <!-- Trust Features -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <!-- Trust 1 -->
+            <div class="bg-white border border-gray-100 rounded-2xl p-7 text-center shadow-sm hover:shadow-lg hover:border-emerald-200 transition-all duration-300"
+                 data-aos="fade-up" data-aos-delay="100">
+
+                <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-emerald-50 mb-5">
+                    <i class="fa-solid fa-file-invoice-dollar text-2xl text-emerald-700"></i>
+                </div>
+
+                <h4 class="text-lg font-bold text-primary-dark mb-3">
+                    Transparent Pricing
+                </h4>
+
+                <p class="text-sm text-gray-600 leading-7">
+                    Clear quotations and an understanding of the agreed work
+                    before the project begins.
+                </p>
+            </div>
+
+            <!-- Trust 2 -->
+            <div class="bg-white border border-gray-100 rounded-2xl p-7 text-center shadow-sm hover:shadow-lg hover:border-emerald-200 transition-all duration-300"
+                 data-aos="fade-up" data-aos-delay="200">
+
+                <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-emerald-50 mb-5">
+                    <i class="fa-solid fa-award text-2xl text-emerald-700"></i>
+                </div>
+
+                <h4 class="text-lg font-bold text-primary-dark mb-3">
+                    Quality Workmanship
+                </h4>
+
+                <p class="text-sm text-gray-600 leading-7">
+                    Careful attention to finishing, detailing and the quality
+                    of work delivered.
+                </p>
+            </div>
+
+            <!-- Trust 3 -->
+            <div class="bg-white border border-gray-100 rounded-2xl p-7 text-center shadow-sm hover:shadow-lg hover:border-emerald-200 transition-all duration-300"
+                 data-aos="fade-up" data-aos-delay="300">
+
+                <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-emerald-50 mb-5">
+                    <i class="fa-solid fa-comments text-2xl text-emerald-700"></i>
+                </div>
+
+                <h4 class="text-lg font-bold text-primary-dark mb-3">
+                    Clear Communication
+                </h4>
+
+                <p class="text-sm text-gray-600 leading-7">
+                    Open discussions about your requirements, project details
+                    and important updates.
+                </p>
+            </div>
+
+            <!-- Trust 4 -->
+            <div class="bg-white border border-gray-100 rounded-2xl p-7 text-center shadow-sm hover:shadow-lg hover:border-emerald-200 transition-all duration-300"
+                 data-aos="fade-up" data-aos-delay="400">
+
+                <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-emerald-50 mb-5">
+                    <i class="fa-solid fa-clipboard-check text-2xl text-emerald-700"></i>
+                </div>
+
+                <h4 class="text-lg font-bold text-primary-dark mb-3">
+                    Responsible Execution
+                </h4>
+
+                <p class="text-sm text-gray-600 leading-7">
+                    A practical approach to planning, coordination and
+                    completing the agreed scope of work.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Final Trust Message -->
+        <div class="mt-14 bg-emerald-950 rounded-3xl p-8 md:p-12 text-center relative overflow-hidden"
+             data-aos="fade-up">
+
+            <div class="absolute -top-20 -right-20 w-64 h-64 bg-emerald-700 rounded-full opacity-20 blur-3xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-green-500 rounded-full opacity-10 blur-3xl"></div>
+
+            <div class="relative z-10">
+
+                <i class="fa-solid fa-house-circle-check text-4xl text-emerald-300 mb-5"></i>
+
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">
+                    Let's Build Something Worth Trusting.
+                </h3>
+
+                <p class="text-emerald-100 max-w-2xl mx-auto leading-7 mb-8">
+                    Tell us about your space, your ideas and your requirements.
+                    Let's discuss the right interior solution for your project.
+                </p>
+
+                <a href="contact_us.html"
+                   class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white text-emerald-900 font-bold rounded-full hover:bg-emerald-100 hover:scale-105 transition-all duration-300 shadow-lg">
+
+                    Discuss Your Project
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Our Values Section -->
+    <section class="py-20 md:py-32 bg-gradient-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-primary-dark mb-4 text-center reveal">Core Values</h2>
+            <p class="text-lg text-text-dark mb-12 max-w-3xl mx-auto text-center reveal" data-aos-delay="200">
+                These pillars guide every project, ensuring we deliver nothing short of extraordinary in our ceiling and partition services.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Value 1: Excellence -->
+                <div class="text-center p-8 border border-gray-200 rounded-xl shadow-md hover:shadow-2xl transition duration-300 bg-white card-glow reveal" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-crown text-5xl text-accent mb-4 icon-bounce"></i>
+                    <h3 class="text-xl font-bold text-primary-dark mb-2">Excellence</h3>
+                    <p class="text-text-dark text-base">Uncompromising quality in every groove, panel, and ceiling—crafted to perfection.</p>
+                </div>
+                <!-- Value 2: Innovation -->
+                <div class="text-center p-8 border border-gray-200 rounded-xl shadow-md hover:shadow-2xl transition duration-300 bg-white card-glow reveal" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-solid fa-lightbulb text-5xl text-accent mb-4 icon-bounce"></i>
+                    <h3 class="text-xl font-bold text-primary-dark mb-2">Innovation</h3>
+                    <p class="text-text-dark text-base">Pushing boundaries with cutting-edge techniques in lighting integration and design.</p>
+                </div>
+                <!-- Value 3: Integrity -->
+                <div class="text-center p-8 border border-gray-200 rounded-xl shadow-md hover:shadow-2xl transition duration-300 bg-white card-glow reveal" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fa-solid fa-handshake text-5xl text-accent mb-4 icon-bounce"></i>
+                    <h3 class="text-xl font-bold text-primary-dark mb-2">Integrity</h3>
+                    <p class="text-text-dark text-base">Transparent processes, honest timelines, and client-centric solutions every step of the way.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+
+    
+<!-- Customer Testimonials Section -->
+<section id="testimonials" class="py-20 md:py-28 bg-gradient-section overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="text-center max-w-3xl mx-auto mb-12" data-aos="fade-up">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-bold tracking-wider mb-5">
+                <i class="fa-solid fa-heart"></i>
+                CUSTOMER EXPERIENCES
+            </span>
+
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-primary-dark mb-5">
+                Trust That Speaks
+                <span class="text-accent">For Itself.</span>
+            </h2>
+
+            <p class="text-gray-600 text-base md:text-lg leading-relaxed">
+                Every space has a story, and every happy customer adds to ours.
+                Discover what people appreciate about working with ALMANNAN DECOR.
+            </p>
+        </div>
+
+        <!-- Rating Header -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 mb-12">
+
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-emerald-800 rounded-xl flex items-center justify-center">
+                    <i class="fa-solid fa-star text-yellow-300 text-xl"></i>
+                </div>
+                <div>
+                    <p class="font-extrabold text-primary-dark text-xl">Customer Reviews</p>
+                    <p class="text-xs text-gray-500">Your feedback matters</p>
+                </div>
+            </div>
+
+            <div class="hidden sm:block w-px h-12 bg-emerald-200"></div>
+
+            <div class="text-center">
+                <div class="flex items-center gap-1 text-yellow-500 text-xl justify-center">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-xs text-gray-500 mt-1">Sample rating display</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- First Marquee Row -->
+    <div class="testimonial-marquee mb-5">
+        <div class="testimonial-track testimonial-track-left">
+
+            <!-- 1 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">RK</div>
+                    <div>
+                        <h3>Rahul Kulkarni</h3>
+                        <span>Residential Project</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The ceiling design gave our living room a completely different look.
+                    The finishing and attention to detail were impressive."
+                </p>
+            </article>
+
+            <!-- 2 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">AS</div>
+                    <div>
+                        <h3>Amit Sharma</h3>
+                        <span>False Ceiling Work</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "I wanted a simple and elegant ceiling design.
+                    The final result matched the style I had in mind."
+                </p>
+            </article>
+
+            <!-- 3 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">IM</div>
+                    <div>
+                        <h3>Imran Malik</h3>
+                        <span>Interior Finishing</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The team understood my requirements and discussed
+                    the design details clearly before starting the work."
+                </p>
+            </article>
+
+            <!-- 4 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">VS</div>
+                    <div>
+                        <h3>Vikram Singh</h3>
+                        <span>POP Design</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The POP work added a neat decorative touch to our interiors.
+                    The overall design looks clean and attractive."
+                </p>
+            </article>
+
+            <!-- 5 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">SP</div>
+                    <div>
+                        <h3>Sandeep Patil</h3>
+                        <span>Partition Work</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The partition design was practical and suited our space.
+                    The work was discussed properly before execution."
+                </p>
+            </article>
+
+            <!-- 6 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">SA</div>
+                    <div>
+                        <h3>Sameer Ahmed</h3>
+                        <span>Gypsum Ceiling</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "I appreciated the clear discussion about the design,
+                    materials and work requirements."
+                </p>
+            </article>
+
+            <!-- Duplicate first row for seamless animation -->
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">RK</div>
+                    <div><h3>Rahul Kulkarni</h3><span>Residential Project</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The ceiling design gave our living room a completely different look. The finishing and attention to detail were impressive."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">AS</div>
+                    <div><h3>Amit Sharma</h3><span>False Ceiling Work</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"I wanted a simple and elegant ceiling design. The final result matched the style I had in mind."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">IM</div>
+                    <div><h3>Imran Malik</h3><span>Interior Finishing</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The team understood my requirements and discussed the design details clearly before starting the work."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">VS</div>
+                    <div><h3>Vikram Singh</h3><span>POP Design</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The POP work added a neat decorative touch to our interiors. The overall design looks clean and attractive."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">SP</div>
+                    <div><h3>Sandeep Patil</h3><span>Partition Work</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The partition design was practical and suited our space. The work was discussed properly before execution."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">SA</div>
+                    <div><h3>Sameer Ahmed</h3><span>Gypsum Ceiling</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"I appreciated the clear discussion about the design, materials and work requirements."</p>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- Second Marquee Row -->
+    <div class="testimonial-marquee">
+        <div class="testimonial-track testimonial-track-right">
+
+            <!-- 7 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">FA</div>
+                    <div>
+                        <h3>Farhan Ali</h3>
+                        <span>Ceiling Design</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The design discussion helped us choose a ceiling style
+                    that worked well with our interiors."
+                </p>
+            </article>
+
+            <!-- 8 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">AK</div>
+                    <div>
+                        <h3>Arjun Kumar</h3>
+                        <span>Home Interior</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The finishing details made a noticeable difference.
+                    The space now has a more polished appearance."
+                </p>
+            </article>
+
+            <!-- 9 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">YA</div>
+                    <div>
+                        <h3>Yusuf Ansari</h3>
+                        <span>Gypsum Partition</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The partition solution helped us organise the space
+                    according to our requirements."
+                </p>
+            </article>
+
+            <!-- 10 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">MJ</div>
+                    <div>
+                        <h3>Mohit Joshi</h3>
+                        <span>POP Wall Design</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "The wall design added character to the room.
+                    We liked the overall look and design approach."
+                </p>
+            </article>
+
+            <!-- 11 -->
+            <article class="testimonial-card">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">PN</div>
+                    <div>
+                        <h3>Priya Nair</h3>
+                        <span>Residential Interiors</span>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">
+                    "I wanted a comfortable and elegant look for my home.
+                    The design ideas helped me plan the space better."
+                </p>
+            </article>
+
+            <!-- Duplicate second row -->
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">FA</div>
+                    <div><h3>Farhan Ali</h3><span>Ceiling Design</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The design discussion helped us choose a ceiling style that worked well with our interiors."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">AK</div>
+                    <div><h3>Arjun Kumar</h3><span>Home Interior</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The finishing details made a noticeable difference. The space now has a more polished appearance."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">YA</div>
+                    <div><h3>Yusuf Ansari</h3><span>Gypsum Partition</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The partition solution helped us organise the space according to our requirements."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">MJ</div>
+                    <div><h3>Mohit Joshi</h3><span>POP Wall Design</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"The wall design added character to the room. We liked the overall look and design approach."</p>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+                <div class="testimonial-card-header">
+                    <div class="testimonial-avatar">PN</div>
+                    <div><h3>Priya Nair</h3><span>Residential Interiors</span></div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-review">"I wanted a comfortable and elegant look for my home. The design ideas helped me plan the space better."</p>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-14 px-4" data-aos="fade-up">
+        <p class="text-gray-600 mb-5">
+            Have a project in mind? We'd love to hear from you.
+        </p>
+
+        <a href="contact_us.html"
+           class="inline-flex items-center gap-3 px-8 py-4 bg-emerald-800 text-white font-bold rounded-full hover:bg-emerald-700 hover:shadow-lg transition-all duration-300">
+            Share Your Project
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+</section>
+
+    <!-- CTA Section -->
+    <section class="py-20 md:py-32 bg-primary-dark text-white text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold mb-4 reveal">Ready to Transform Your Space?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto reveal" data-aos-delay="200">
+                Join the legacy of luxury interiors with ALMANNAN DECOR. Let's craft something extraordinary together with our expert ceiling and partition services.
+            </p>
+            <a href="index.html#contact" class="inline-block px-8 py-3 text-lg font-semibold rounded-full bg-accent text-primary-dark hover:bg-white transition duration-300 shadow-xl transform hover:scale-105 cta-button reveal" data-aos="zoom-in" data-aos-delay="400">
+                Get Your Free Consultation
+            </a>
+        </div>
+    </section>
+
+
+<!-- ==========================================
+     ALMANNAN DECOR - MAIN FOOTER
+=========================================== -->
+
+<footer id="main-footer" class="site-footer" data-aos="fade-up">
+
+    <div class="footer-container">
+
+        <!-- Footer Main Content -->
+        <div class="footer-grid">
+
+            <!-- Column 1: Brand Information -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    ALMANNAN <span>DECOR</span>
+                </a>
+
+                <p class="footer-description">
+                    Transforming spaces with thoughtful designs,
+                    quality craftsmanship and reliable interior
+                    finishing solutions. Your vision, our commitment.
+                </p>
+
+                <div class="footer-brand-tagline">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Creating Spaces That Inspire.</span>
+                </div>
+
+            </div>
+
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-links">
+
+                <h3 class="footer-heading">Quick Links</h3>
+
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="About_Us.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Services.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Our Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Why_Us.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Why Choose Us
+                        </a>
+                    </li>
+
+                     <li>
+                        <a href="Projects.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                           Project Gallery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact_us.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <!-- Column 3: Contact Information -->
+            <div class="footer-contact">
+
+                <h3 class="footer-heading">Get In Touch</h3>
+
+                <ul>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+
+                        <div>
+                            <strong>Our Location</strong>
+                            <p>Aurangabad, Maharashtra, India</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </span>
+
+                        <div>
+                            <strong>Call Us</strong>
+                            <a href="tel:+919545351156">
+                                +91 95453 51156
+                            </a>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+
+                        <div>
+                            <strong>Email Us</strong>
+                            <a href="mailto:almannan.decor@gmail.com">
+                                almannan.decor@gmail.com
+                            </a>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </span>
+
+                        <div>
+                            <strong>Working Hours</strong>
+                            <p>Monday - Saturday</p>
+                            <p>9:00 AM - 7:00 PM</p>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Column 4: Social Media & WhatsApp -->
+            <div class="footer-social">
+
+                <h3 class="footer-heading">Stay Connected</h3>
+
+                <p class="footer-social-description">
+                    Have a design idea or an interior project?
+                    Connect with us and let's discuss your requirements.
+                </p>
+
+                <!-- Social Media Icons -->
+                <div class="footer-social-icons">
+
+                    <a href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/919545351156"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="mailto:almannan.decor@gmail.com"
+                       aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+
+                <!-- WhatsApp CTA -->
+                <a href="https://wa.me/919545351156"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Chat With Us
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Trust Features -->
+        <div class="footer-trust-strip">
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <span>Transparent Pricing</span>
+            </div>
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-award"></i>
+                <span>Quality Workmanship</span>
+            </div>
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-handshake"></i>
+                <span>Customer Commitment</span>
+            </div>
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Timely Coordination</span>
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                <strong>ALMANNAN DECOR.</strong>
+                All Rights Reserved.
+            </p>
+
+            <p class="footer-bottom-credit">
+    Designed & Developed with
+<!-- 2. Laptop Code -->
+<i class="fa-solid fa-laptop-code"></i>
+    by
+    <a href="https://syedsaqueeb.netlify.app/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Syed Saqueeb
+    </a>
+</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ALMANNAN DECOR - Complete About Page JavaScript -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // ==========================================
+    // 1. AOS INITIALIZATION
+    // ==========================================
+    if (typeof AOS !== "undefined") {
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: "ease-out-cubic",
+            offset: 80
+        });
+    }
+
+
+    // ==========================================
+    // 2. MOBILE MENU TOGGLE
+    // ==========================================
+    const mobileMenuButton = document.getElementById("mobile-menu-button");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    if (mobileMenuButton && mobileMenu) {
+
+        mobileMenuButton.addEventListener("click", function () {
+            mobileMenu.classList.toggle("open");
+        });
+
+        // Close menu after clicking a navigation link
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                mobileMenu.classList.remove("open");
+            });
+        });
+    }
+
+
+    // ==========================================
+    // 3. DYNAMIC FOOTER YEAR
+    // ==========================================
+    const yearElement = document.getElementById("current-year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
+
+    // ==========================================
+    // 4. TRANSPARENT NAVBAR ON SCROLL
+    // ==========================================
+    const header = document.querySelector("header");
+
+    if (header) {
+
+        function updateHeader() {
+            if (window.scrollY > 100) {
+                header.classList.add("scrolled");
+            } else {
+                header.classList.remove("scrolled");
+            }
+        }
+
+        window.addEventListener("scroll", updateHeader, {
+            passive: true
+        });
+
+        updateHeader();
+    }
+
+
+    // ==========================================
+    // 5. ANIMATED COUNTERS
+    // ==========================================
+    const counters = document.querySelectorAll(".counter");
+
+    function animateCounter(counter) {
+
+        const target = parseInt(counter.getAttribute("data-target"), 10);
+
+        if (isNaN(target)) return;
+
+        const duration = 2000;
+        const startTime = performance.now();
+
+        function updateCounter(currentTime) {
+
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+
+            // Smooth counting animation
+            const easedProgress = 1 - Math.pow(1 - progress, 3);
+
+            counter.textContent = Math.floor(target * easedProgress);
+
+            if (progress < 1) {
+                requestAnimationFrame(updateCounter);
+            } else {
+                counter.textContent = target;
+            }
+        }
+
+        requestAnimationFrame(updateCounter);
+    }
+
+
+    // Trigger counters when they become visible
+    if ("IntersectionObserver" in window && counters.length > 0) {
+
+        const counterObserver = new IntersectionObserver(function (entries, observer) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    animateCounter(entry.target);
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        }, {
+            threshold: 0.3
+        });
+
+        counters.forEach(function (counter) {
+            counterObserver.observe(counter);
+        });
+
+    }
+
+
+    // ==========================================
+    // 6. SMOOTH REVEAL ON SCROLL
+    // ==========================================
+    const reveals = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window && reveals.length > 0) {
+
+        const revealObserver = new IntersectionObserver(function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("active");
+
+                    revealObserver.unobserve(entry.target);
+                }
+
+            });
+
+        }, {
+            threshold: 0.15
+        });
+
+        reveals.forEach(function (element) {
+            revealObserver.observe(element);
+        });
+
+    } else {
+
+        // Show elements if IntersectionObserver is unavailable
+        reveals.forEach(function (element) {
+            element.classList.add("active");
+        });
+
+    }
+
+
+    // ==========================================
+    // 7. THREE.JS HERO PARTICLE BACKGROUND
+    // ==========================================
+    function setupThreeJS() {
+
+        const canvas = document.getElementById("hero-canvas");
+        const heroSection = document.getElementById("hero-about");
+
+        if (!canvas || !heroSection) return;
+
+        if (typeof THREE === "undefined") {
+            console.warn("Three.js is not loaded. Skipping particle animation.");
+            return;
+        }
+
+        let scene;
+        let camera;
+        let renderer;
+        let particles;
+        let animationFrame;
+
+        const particleCount = 200;
+
+        function init() {
+
+            const width = heroSection.clientWidth;
+            const height = heroSection.clientHeight;
+
+            if (!width || !height) return;
+
+            // Scene
+            scene = new THREE.Scene();
+
+            // Camera
+            camera = new THREE.PerspectiveCamera(
+                75,
+                width / height,
+                0.1,
+                1000
+            );
+
+            camera.position.z = 10;
+
+            // Renderer
+            renderer = new THREE.WebGLRenderer({
+                canvas: canvas,
+                alpha: true,
+                antialias: true
+            });
+
+            renderer.setPixelRatio(
+                Math.min(window.devicePixelRatio, 2)
+            );
+
+            renderer.setSize(width, height);
+
+            // Particle Geometry
+            const geometry = new THREE.BufferGeometry();
+            const vertices = [];
+
+            for (let i = 0; i < particleCount; i++) {
+
+                const x = Math.random() * 20 - 10;
+                const y = Math.random() * 20 - 10;
+                const z = Math.random() * 20 - 10;
+
+                vertices.push(x, y, z);
+            }
+
+            geometry.setAttribute(
+                "position",
+                new THREE.Float32BufferAttribute(vertices, 3)
+            );
+
+            // Emerald Green Particle Material
+            const material = new THREE.PointsMaterial({
+                color: 0x34D399,
+                size: 0.05,
+                transparent: true,
+                opacity: 0.8
+            });
+
+            particles = new THREE.Points(geometry, material);
+
+            scene.add(particles);
+
+            // Resize Handler
+            window.addEventListener("resize", onWindowResize, {
+                passive: true
+            });
+
+            // Mouse Parallax Effect
+            document.addEventListener("mousemove", onMouseMove, {
+                passive: true
+            });
+
+            animate();
+        }
+
+
+        // Resize Canvas
+        function onWindowResize() {
+
+            const width = heroSection.clientWidth;
+            const height = heroSection.clientHeight;
+
+            if (!width || !height || !renderer) return;
+
+            camera.aspect = width / height;
+
+            camera.updateProjectionMatrix();
+
+            renderer.setSize(width, height);
+        }
+
+
+        // Mouse Movement Effect
+        function onMouseMove(event) {
+
+            if (!particles) return;
+
+            const mouseX = (event.clientX / window.innerWidth) * 2 - 1;
+
+            const mouseY = -(event.clientY / window.innerHeight) * 2 + 1;
+
+            particles.rotation.y = mouseX * 0.1;
+
+            particles.rotation.x = mouseY * 0.1;
+        }
+
+
+        // Animation Loop
+        function animate() {
+
+            animationFrame = requestAnimationFrame(animate);
+
+            if (particles) {
+
+                particles.rotation.y += 0.0005;
+
+                particles.rotation.x += 0.0002;
+            }
+
+            renderer.render(scene, camera);
+        }
+
+
+        // Initialize Three.js
+        try {
+            init();
+        } catch (error) {
+            console.error("Three.js initialization failed:", error);
+        }
+
+    }
+
+
+    // Start Three.js only if the hero canvas exists
+    if (document.getElementById("hero-canvas")) {
+        setupThreeJS();
+    }
+
+
+});
+</script>
+</body>
+</html>

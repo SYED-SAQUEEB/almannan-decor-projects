@@ -1,0 +1,2214 @@
+
+/* =========================================================
+   ALMANNAN DECOR
+   GYPSUM BOARD FALSE CEILING PAGE
+   PREMIUM EMERALD DESIGN SYSTEM
+========================================================= */
+
+/* -------------------------
+   ROOT & BASE
+------------------------- */
+
+:root {
+    --gypsum-primary: #022C22;
+    --gypsum-deep: #064E3B;
+    --gypsum-accent: #047857;
+    --gypsum-mint: #34D399;
+    --gypsum-light: #A7F3D0;
+    --gypsum-pale: #ECFDF5;
+    --gypsum-white: #FFFFFF;
+    --gypsum-text: #263B34;
+    --gypsum-muted: #64756D;
+    --gypsum-border: #DCEAE3;
+    --gypsum-shadow: 0 15px 45px rgba(2, 44, 34, 0.09);
+    --gypsum-radius: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--gypsum-text);
+    overflow-x: hidden;
+}
+
+.gypsum-container {
+    width: min(1180px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+.gypsum-section {
+    padding: 100px 0;
+    position: relative;
+    background: var(--gypsum-white);
+}
+
+.gypsum-light-bg {
+    background: #F5FAF7;
+}
+
+.gypsum-dark-section {
+    background: var(--gypsum-primary);
+    color: var(--gypsum-white);
+}
+
+
+/* -------------------------
+   COMMON SECTION HEADING
+------------------------- */
+
+.gypsum-section-heading {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 55px;
+}
+
+.gypsum-section-label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--gypsum-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    margin-bottom: 16px;
+}
+
+.gypsum-section-label span {
+    width: 30px;
+    height: 2px;
+    background: var(--gypsum-mint);
+    border-radius: 10px;
+}
+
+.gypsum-section-heading h2,
+.gypsum-about-content h2,
+.gypsum-cost-content h2 {
+    color: var(--gypsum-primary);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(27px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.gypsum-section-heading h2 span,
+.gypsum-about-content h2 span,
+.gypsum-cost-content h2 span {
+    color: var(--gypsum-accent);
+}
+
+.gypsum-section-heading > p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--gypsum-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.gypsum-heading-light h2 {
+    color: white;
+}
+
+.gypsum-heading-light h2 span {
+    color: var(--gypsum-mint);
+}
+
+.gypsum-heading-light > p {
+    color: rgba(255,255,255,.72);
+}
+
+.gypsum-heading-light .gypsum-section-label {
+    color: var(--gypsum-light);
+}
+
+
+/* -------------------------
+   BUTTONS
+------------------------- */
+
+.gypsum-btn {
+    min-height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 13px 24px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.gypsum-btn-primary {
+    background: var(--gypsum-accent);
+    color: white;
+    box-shadow: 0 8px 22px rgba(4, 120, 87, .2);
+}
+
+.gypsum-btn-primary:hover {
+    background: var(--gypsum-primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.gypsum-btn-outline {
+    color: white;
+    border: 1px solid rgba(255,255,255,.65);
+    background: rgba(255,255,255,.08);
+}
+
+.gypsum-btn-outline:hover {
+    background: white;
+    color: var(--gypsum-primary);
+    transform: translateY(-3px);
+}
+
+.gypsum-btn-white {
+    background: white;
+    color: var(--gypsum-primary);
+}
+
+.gypsum-btn-white:hover {
+    background: var(--gypsum-pale);
+    transform: translateY(-3px);
+}
+
+.gypsum-btn-contact-outline {
+    border: 1px solid rgba(255,255,255,.55);
+    color: white;
+}
+
+.gypsum-btn-contact-outline:hover {
+    background: rgba(255,255,255,.12);
+    color: white;
+}
+
+
+/* =========================================================
+   1. HERO SECTION
+========================================================= */
+
+.gypsum-hero {
+    min-height: 690px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--gypsum-primary);
+    isolation: isolate;
+}
+
+.gypsum-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=90");
+    background-size: cover;
+    background-position: center;
+    animation: gypsumHeroZoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes gypsumHeroZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.08); }
+}
+
+.gypsum-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(90deg,
+            rgba(2,44,34,.96) 0%,
+            rgba(2,44,34,.87) 48%,
+            rgba(2,44,34,.38) 100%),
+        linear-gradient(0deg,
+            rgba(2,44,34,.35),
+            transparent 50%);
+}
+
+.gypsum-hero-content {
+    width: min(1180px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 95px 0 115px;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.gypsum-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 11px;
+    color: rgba(255,255,255,.65);
+    font-size: 11px;
+    margin-bottom: 48px;
+}
+
+.gypsum-breadcrumb a {
+    color: var(--gypsum-light);
+    transition: color .3s ease;
+}
+
+.gypsum-breadcrumb a:hover {
+    color: white;
+}
+
+.gypsum-breadcrumb i {
+    font-size: 9px;
+}
+
+.gypsum-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gypsum-light);
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.gypsum-eyebrow span {
+    width: 35px;
+    height: 2px;
+    background: var(--gypsum-mint);
+}
+
+.gypsum-hero h1 {
+    max-width: 850px;
+    color: white;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(40px, 6.5vw, 76px);
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.gypsum-hero h1 span {
+    display: block;
+    color: var(--gypsum-mint);
+}
+
+.gypsum-hero-content > p {
+    max-width: 620px;
+    color: rgba(255,255,255,.83);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 32px;
+}
+
+.gypsum-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.gypsum-hero-trust {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 38px;
+    color: rgba(255,255,255,.85);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.gypsum-hero-trust span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gypsum-hero-trust i {
+    color: var(--gypsum-mint);
+}
+
+.gypsum-scroll {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,.7);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.gypsum-scroll i {
+    color: var(--gypsum-mint);
+    animation: gypsumArrow 1.5s infinite;
+}
+
+@keyframes gypsumArrow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(7px); }
+}
+
+
+/* =========================================================
+   2. ABOUT SECTION
+========================================================= */
+
+.gypsum-about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.gypsum-about-image {
+    position: relative;
+    min-height: 460px;
+}
+
+.gypsum-about-image > img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: var(--gypsum-shadow);
+}
+
+.gypsum-image-caption {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 19px;
+    border-radius: 12px;
+    color: var(--gypsum-primary);
+    background: white;
+    box-shadow: var(--gypsum-shadow);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.gypsum-image-caption i {
+    color: var(--gypsum-accent);
+}
+
+.gypsum-about-content .gypsum-section-label {
+    justify-content: flex-start;
+}
+
+.gypsum-about-content h2 {
+    font-size: clamp(28px, 3.7vw, 41px);
+}
+
+.gypsum-about-content > p {
+    color: var(--gypsum-muted);
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.gypsum-about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 27px 0;
+}
+
+.gypsum-about-points div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--gypsum-primary);
+}
+
+.gypsum-about-points i {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    color: var(--gypsum-accent);
+    background: var(--gypsum-pale);
+}
+
+.gypsum-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gypsum-accent);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.gypsum-text-link:hover {
+    gap: 16px;
+    color: var(--gypsum-primary);
+}
+
+
+/* =========================================================
+   3. BENEFITS
+========================================================= */
+
+.gypsum-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gypsum-benefit-card {
+    padding: 33px 28px;
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 18px;
+    transition: .35s ease;
+}
+
+.gypsum-benefit-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gypsum-mint);
+    box-shadow: var(--gypsum-shadow);
+}
+
+.gypsum-benefit-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: var(--gypsum-pale);
+    color: var(--gypsum-accent);
+    border-radius: 15px;
+    font-size: 21px;
+    margin-bottom: 23px;
+    transition: .3s ease;
+}
+
+.gypsum-benefit-card:hover .gypsum-benefit-icon {
+    background: var(--gypsum-accent);
+    color: white;
+}
+
+.gypsum-benefit-card h3 {
+    color: var(--gypsum-primary);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.gypsum-benefit-card p {
+    color: var(--gypsum-muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   4. DESIGN GALLERY
+========================================================= */
+
+.gypsum-design-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.gypsum-design-card {
+    overflow: hidden;
+    border-radius: 17px;
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    transition: .35s ease;
+}
+
+.gypsum-design-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--gypsum-shadow);
+}
+
+.gypsum-design-card img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.gypsum-design-card:hover img {
+    transform: scale(1.06);
+}
+
+.gypsum-design-info {
+    padding: 23px;
+    position: relative;
+}
+
+.gypsum-design-info > span {
+    display: inline-block;
+    color: var(--gypsum-accent);
+    background: var(--gypsum-pale);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 30px;
+    margin-bottom: 12px;
+}
+
+.gypsum-design-info h3 {
+    color: var(--gypsum-primary);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.gypsum-design-info p {
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   5. LIGHTING
+========================================================= */
+
+.gypsum-lighting-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gypsum-lighting-item {
+    padding: 30px 24px;
+    text-align: center;
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(167,243,208,.14);
+    border-radius: 17px;
+    transition: .3s ease;
+}
+
+.gypsum-lighting-item:hover {
+    background: rgba(52,211,153,.1);
+    transform: translateY(-6px);
+    border-color: rgba(52,211,153,.5);
+}
+
+.gypsum-lighting-item > i {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 15px;
+    background: rgba(52,211,153,.13);
+    color: var(--gypsum-mint);
+    font-size: 22px;
+}
+
+.gypsum-lighting-item h3 {
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.gypsum-lighting-item p {
+    color: rgba(255,255,255,.66);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.gypsum-lighting-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 28px;
+    padding: 20px;
+    background: rgba(167,243,208,.08);
+    border: 1px solid rgba(167,243,208,.18);
+    border-radius: 13px;
+}
+
+.gypsum-lighting-note i {
+    color: var(--gypsum-mint);
+    font-size: 18px;
+    margin-top: 3px;
+}
+
+.gypsum-lighting-note p {
+    color: rgba(255,255,255,.8);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   6. MATERIALS
+========================================================= */
+
+.gypsum-material-layout {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 55px;
+    align-items: start;
+}
+
+.gypsum-material-image {
+    position: sticky;
+    top: 120px;
+}
+
+.gypsum-material-image img {
+    width: 100%;
+    height: 580px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: var(--gypsum-shadow);
+}
+
+.gypsum-material-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.gypsum-material-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    padding: 17px;
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 13px;
+    transition: .3s ease;
+}
+
+.gypsum-material-item:hover {
+    border-color: var(--gypsum-mint);
+    transform: translateX(5px);
+}
+
+.gypsum-material-item > span {
+    flex-shrink: 0;
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    background: var(--gypsum-pale);
+    color: var(--gypsum-accent);
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+.gypsum-material-item h3 {
+    color: var(--gypsum-primary);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.gypsum-material-item p {
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.gypsum-board-types {
+    margin-top: 65px;
+    padding: 35px;
+    border-radius: 20px;
+    background: var(--gypsum-pale);
+}
+
+.gypsum-board-types > h3 {
+    color: var(--gypsum-primary);
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.gypsum-board-type-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gypsum-board-type-grid > div {
+    text-align: center;
+    padding: 22px 13px;
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 14px;
+}
+
+.gypsum-board-type-grid i {
+    color: var(--gypsum-accent);
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.gypsum-board-type-grid h4 {
+    color: var(--gypsum-primary);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.gypsum-board-type-grid p {
+    color: var(--gypsum-muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.gypsum-small-note {
+    margin-top: 22px;
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   7. ROOM APPLICATIONS
+========================================================= */
+
+.gypsum-room-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gypsum-room-card {
+    overflow: hidden;
+    background: white;
+    border-radius: 17px;
+    box-shadow: 0 5px 25px rgba(2,44,34,.045);
+    transition: .35s ease;
+}
+
+.gypsum-room-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--gypsum-shadow);
+}
+
+.gypsum-room-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gypsum-room-card > div {
+    padding: 22px;
+}
+
+.gypsum-room-card h3 {
+    color: var(--gypsum-primary);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.gypsum-room-card p {
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   8. INSTALLATION PROCESS
+========================================================= */
+
+.gypsum-process-timeline {
+    max-width: 850px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.gypsum-process-timeline::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    bottom: 25px;
+    left: 28px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        var(--gypsum-mint),
+        var(--gypsum-border)
+    );
+}
+
+.gypsum-process-step {
+    display: flex;
+    gap: 27px;
+    position: relative;
+    padding-bottom: 28px;
+}
+
+.gypsum-process-number {
+    flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    z-index: 2;
+    border-radius: 16px;
+    background: var(--gypsum-primary);
+    color: var(--gypsum-mint);
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(2,44,34,.15);
+}
+
+.gypsum-process-content {
+    flex: 1;
+    padding: 20px 25px;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 14px;
+    background: white;
+    transition: .3s ease;
+}
+
+.gypsum-process-content:hover {
+    border-color: var(--gypsum-mint);
+    box-shadow: var(--gypsum-shadow);
+}
+
+.gypsum-process-content h3 {
+    color: var(--gypsum-primary);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.gypsum-process-content p {
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   9. ADVANTAGES & CONSIDERATIONS
+========================================================= */
+
+.gypsum-pros-cons-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.gypsum-pros,
+.gypsum-cons {
+    padding: 35px;
+    border-radius: 18px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(167,243,208,.15);
+}
+
+.gypsum-pros h3,
+.gypsum-cons h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.gypsum-pros h3 i {
+    color: var(--gypsum-mint);
+}
+
+.gypsum-cons h3 i {
+    color: #FCD34D;
+}
+
+.gypsum-pros ul,
+.gypsum-cons ul {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.gypsum-pros li,
+.gypsum-cons li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: rgba(255,255,255,.78);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.gypsum-pros li i {
+    color: var(--gypsum-mint);
+    margin-top: 3px;
+}
+
+.gypsum-cons li i {
+    color: #FCD34D;
+    margin-top: 3px;
+}
+
+
+/* =========================================================
+   10. PROJECT GALLERY
+========================================================= */
+
+.gypsum-gallery-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: 220px 220px;
+    gap: 15px;
+}
+
+.gypsum-gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: var(--gypsum-primary);
+}
+
+.gypsum-gallery-item.gallery-large {
+    grid-row: span 2;
+}
+
+.gypsum-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.gypsum-gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gypsum-gallery-item > span {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 22px;
+    background: rgba(2,44,34,.35);
+    opacity: 0;
+    transition: .3s ease;
+}
+
+.gypsum-gallery-item:hover > span {
+    opacity: 1;
+}
+
+.gypsum-gallery-disclaimer {
+    text-align: center;
+    color: var(--gypsum-muted);
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+
+/* =========================================================
+   11. COST FACTORS
+========================================================= */
+
+.gypsum-cost-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.gypsum-cost-content .gypsum-section-label {
+    justify-content: flex-start;
+}
+
+.gypsum-cost-content h2 {
+    font-size: clamp(28px, 3.6vw, 40px);
+}
+
+.gypsum-cost-content > p {
+    color: var(--gypsum-muted);
+    font-size: 13px;
+    line-height: 2;
+    margin: 20px 0 28px;
+}
+
+.gypsum-cost-factors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.gypsum-cost-factors > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 75px;
+    padding: 15px;
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 13px;
+    transition: .3s ease;
+}
+
+.gypsum-cost-factors > div:hover {
+    border-color: var(--gypsum-mint);
+    transform: translateY(-3px);
+}
+
+.gypsum-cost-factors i {
+    flex-shrink: 0;
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--gypsum-pale);
+    color: var(--gypsum-accent);
+}
+
+.gypsum-cost-factors span {
+    color: var(--gypsum-primary);
+    font-size: 10px;
+    line-height: 1.6;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   12. MAINTENANCE
+========================================================= */
+
+.gypsum-care-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gypsum-care-card {
+    padding: 30px 25px;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 16px;
+    background: white;
+    transition: .3s ease;
+}
+
+.gypsum-care-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--gypsum-shadow);
+    border-color: var(--gypsum-mint);
+}
+
+.gypsum-care-card > i {
+    color: var(--gypsum-accent);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.gypsum-care-card h3 {
+    color: var(--gypsum-primary);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.gypsum-care-card p {
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.gypsum-maintenance-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #FDE68A;
+    background: #FFFBEB;
+    border-radius: 13px;
+}
+
+.gypsum-maintenance-alert i {
+    color: #B45309;
+    font-size: 18px;
+    margin-top: 3px;
+}
+
+.gypsum-maintenance-alert p {
+    color: #78350F;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   13. FAQ
+========================================================= */
+
+.gypsum-faq-layout {
+    display: grid;
+    grid-template-columns: .75fr 1.25fr;
+    align-items: start;
+    gap: 65px;
+}
+
+.gypsum-faq-intro {
+    position: sticky;
+    top: 120px;
+}
+
+.gypsum-faq-intro .gypsum-section-label {
+    justify-content: flex-start;
+}
+
+.gypsum-faq-intro h2 {
+    color: var(--gypsum-primary);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(29px, 3.5vw, 41px);
+    line-height: 1.35;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.gypsum-faq-intro h2 span {
+    color: var(--gypsum-accent);
+}
+
+.gypsum-faq-intro > p {
+    color: var(--gypsum-muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.gypsum-faq-help {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    margin-top: 30px;
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 14px;
+}
+
+.gypsum-faq-help > i {
+    color: var(--gypsum-accent);
+    font-size: 23px;
+}
+
+.gypsum-faq-help strong {
+    display: block;
+    color: var(--gypsum-primary);
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.gypsum-faq-help p {
+    color: var(--gypsum-muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.gypsum-faq-help a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--gypsum-accent);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.gypsum-faq-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 18px;
+    height: 53px;
+    border: 1px solid var(--gypsum-border);
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.gypsum-faq-search i {
+    color: var(--gypsum-accent);
+}
+
+.gypsum-faq-search input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    color: var(--gypsum-primary);
+    background: transparent;
+    font-size: 12px;
+}
+
+.gypsum-faq-search input::placeholder {
+    color: #98A69F;
+}
+
+.gypsum-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.gypsum-faq-item {
+    background: white;
+    border: 1px solid var(--gypsum-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.gypsum-faq-item.active {
+    border-color: var(--gypsum-mint);
+    box-shadow: 0 6px 20px rgba(2,44,34,.05);
+}
+
+.gypsum-faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    padding: 19px 21px;
+    text-align: left;
+    color: var(--gypsum-primary);
+    background: white;
+    border: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.gypsum-faq-question i {
+    flex-shrink: 0;
+    color: var(--gypsum-accent);
+    font-size: 13px;
+    transition: transform .3s ease;
+}
+
+.gypsum-faq-item.active .gypsum-faq-question {
+    color: var(--gypsum-accent);
+}
+
+.gypsum-faq-item.active .gypsum-faq-question i {
+    transform: rotate(45deg);
+}
+
+.gypsum-faq-answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .35s ease;
+}
+
+.gypsum-faq-item.active .gypsum-faq-answer {
+    grid-template-rows: 1fr;
+}
+
+.gypsum-faq-answer p {
+    overflow: hidden;
+    padding: 0 21px;
+    color: var(--gypsum-muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.gypsum-faq-item.active .gypsum-faq-answer p {
+    padding-bottom: 20px;
+}
+
+.faq-no-results {
+    padding: 20px;
+    text-align: center;
+    color: var(--gypsum-muted);
+    background: white;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   14 & 15. CONTACT
+========================================================= */
+
+.gypsum-contact-section {
+    padding: 90px 0 80px;
+    background: var(--gypsum-primary);
+}
+
+.gypsum-contact-card {
+    position: relative;
+    overflow: hidden;
+    padding: 65px 35px;
+    text-align: center;
+    border: 1px solid rgba(167,243,208,.2);
+    border-radius: 25px;
+    background: linear-gradient(125deg, #064E3B, #047857);
+}
+
+.gypsum-contact-decoration {
+    position: absolute;
+    top: -170px;
+    right: -100px;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 50%;
+}
+
+.gypsum-contact-decoration::before,
+.gypsum-contact-decoration::after {
+    content: "";
+    position: absolute;
+    inset: 35px;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+}
+
+.gypsum-contact-decoration::after {
+    inset: 75px;
+}
+
+.gypsum-contact-content {
+    position: relative;
+    z-index: 1;
+}
+
+.gypsum-contact-label {
+    color: var(--gypsum-light);
+}
+
+.gypsum-contact-content h2 {
+    color: white;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(30px, 4.5vw, 49px);
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.gypsum-contact-content h2 span {
+    color: var(--gypsum-mint);
+}
+
+.gypsum-contact-content > p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: rgba(255,255,255,.8);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.gypsum-contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.gypsum-contact-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.gypsum-contact-details > div {
+    text-align: center;
+    padding: 25px 15px;
+    border: 1px solid rgba(167,243,208,.14);
+    border-radius: 15px;
+    background: rgba(255,255,255,.05);
+}
+
+.gypsum-contact-details i {
+    color: var(--gypsum-mint);
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.gypsum-contact-details h3 {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.gypsum-contact-details p,
+.gypsum-contact-details a {
+    color: rgba(255,255,255,.7);
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.gypsum-contact-details a:hover {
+    color: var(--gypsum-mint);
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+
+/* Large tablets and smaller desktops */
+
+@media (max-width: 1024px) {
+
+    .gypsum-container {
+        width: min(100% - 45px, 900px);
+    }
+
+    .gypsum-section {
+        padding: 80px 0;
+    }
+
+    .gypsum-about-grid {
+        gap: 40px;
+    }
+
+    .gypsum-material-layout,
+    .gypsum-cost-layout {
+        gap: 35px;
+    }
+
+    .gypsum-faq-layout {
+        gap: 35px;
+    }
+
+    .gypsum-design-grid,
+    .gypsum-room-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gypsum-benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gypsum-lighting-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gypsum-board-type-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gypsum-gallery-grid {
+        grid-template-rows: 190px 190px;
+    }
+}
+
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 85px;
+    }
+
+    .gypsum-container {
+        width: calc(100% - 34px);
+    }
+
+    .gypsum-section {
+        padding: 70px 0;
+    }
+
+    .gypsum-section-heading {
+        margin-bottom: 38px;
+    }
+
+    .gypsum-hero {
+        min-height: 650px;
+    }
+
+    .gypsum-hero-overlay {
+        background:
+            linear-gradient(90deg,
+                rgba(2,44,34,.94),
+                rgba(2,44,34,.75)),
+            linear-gradient(0deg,
+                rgba(2,44,34,.35),
+                transparent);
+    }
+
+    .gypsum-hero-content {
+        padding: 75px 0 105px;
+    }
+
+    .gypsum-breadcrumb {
+        margin-bottom: 35px;
+    }
+
+    .gypsum-hero-content > p {
+        max-width: 570px;
+    }
+
+    .gypsum-about-grid,
+    .gypsum-material-layout,
+    .gypsum-cost-layout,
+    .gypsum-faq-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .gypsum-about-grid {
+        gap: 38px;
+    }
+
+    .gypsum-about-image,
+    .gypsum-about-image img {
+        min-height: 350px;
+        height: 350px;
+    }
+
+    .gypsum-about-content {
+        max-width: 650px;
+    }
+
+    .gypsum-material-image {
+        position: static;
+    }
+
+    .gypsum-material-image img {
+        height: 350px;
+    }
+
+    .gypsum-faq-intro {
+        position: static;
+        max-width: 650px;
+    }
+
+    .gypsum-faq-layout {
+        gap: 35px;
+    }
+
+    .gypsum-cost-layout {
+        gap: 35px;
+    }
+
+    .gypsum-pros-cons-grid {
+        gap: 15px;
+    }
+
+    .gypsum-pros,
+    .gypsum-cons {
+        padding: 25px;
+    }
+
+    .gypsum-gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 180px 180px;
+    }
+
+    .gypsum-gallery-item.gallery-large {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .gypsum-container {
+        width: calc(100% - 30px);
+    }
+
+    .gypsum-section {
+        padding: 58px 0;
+    }
+
+    .gypsum-section-heading {
+        margin-bottom: 32px;
+    }
+
+    .gypsum-section-heading h2 {
+        font-size: 27px;
+        line-height: 1.4;
+    }
+
+    .gypsum-section-heading > p {
+        font-size: 11px;
+        line-height: 1.9;
+    }
+
+    .gypsum-section-label {
+        font-size: 9px;
+        letter-spacing: 1.7px;
+    }
+
+
+    /* Hero */
+
+    .gypsum-hero {
+        min-height: 680px;
+        align-items: center;
+    }
+
+    .gypsum-hero-content {
+        width: calc(100% - 34px);
+        padding: 60px 0 95px;
+    }
+
+    .gypsum-breadcrumb {
+        font-size: 9px;
+        gap: 7px;
+        margin-bottom: 34px;
+    }
+
+    .gypsum-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.6px;
+        margin-bottom: 17px;
+    }
+
+    .gypsum-hero h1 {
+        font-size: clamp(36px, 10vw, 48px);
+        line-height: 1.22;
+        margin-bottom: 20px;
+    }
+
+    .gypsum-hero-content > p {
+        font-size: 12px;
+        line-height: 1.9;
+        margin-bottom: 25px;
+    }
+
+    .gypsum-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 11px;
+    }
+
+    .gypsum-btn {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 17px;
+        font-size: 11px;
+    }
+
+    .gypsum-hero-trust {
+        gap: 12px 17px;
+        margin-top: 27px;
+        font-size: 9px;
+    }
+
+    .gypsum-scroll {
+        font-size: 8px;
+        bottom: 17px;
+    }
+
+
+    /* About */
+
+    .gypsum-about-grid {
+        gap: 30px;
+    }
+
+    .gypsum-about-image,
+    .gypsum-about-image img {
+        min-height: 270px;
+        height: 270px;
+    }
+
+    .gypsum-image-caption {
+        left: 12px;
+        bottom: 12px;
+        padding: 11px 13px;
+        font-size: 9px;
+    }
+
+    .gypsum-about-content h2 {
+        font-size: 27px;
+    }
+
+    .gypsum-about-content > p {
+        font-size: 11px;
+    }
+
+    .gypsum-about-points {
+        gap: 12px;
+    }
+
+    .gypsum-about-points div {
+        font-size: 9px;
+    }
+
+
+    /* Benefits */
+
+    .gypsum-benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .gypsum-benefit-card {
+        padding: 23px;
+    }
+
+    .gypsum-benefit-icon {
+        width: 47px;
+        height: 47px;
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .gypsum-benefit-card h3 {
+        font-size: 14px;
+    }
+
+    .gypsum-benefit-card p {
+        font-size: 10px;
+    }
+
+
+    /* Designs */
+
+    .gypsum-design-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+    }
+
+    .gypsum-design-card {
+        border-radius: 12px;
+    }
+
+    .gypsum-design-card img {
+        height: 145px;
+    }
+
+    .gypsum-design-info {
+        padding: 13px;
+    }
+
+    .gypsum-design-info > span {
+        font-size: 8px;
+        padding: 4px 8px;
+        margin-bottom: 8px;
+    }
+
+    .gypsum-design-info h3 {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .gypsum-design-info p {
+        font-size: 9px;
+        line-height: 1.7;
+    }
+
+
+    /* Lighting */
+
+    .gypsum-lighting-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+    }
+
+    .gypsum-lighting-item {
+        padding: 21px 13px;
+    }
+
+    .gypsum-lighting-item > i {
+        width: 43px;
+        height: 43px;
+        font-size: 17px;
+        margin-bottom: 13px;
+    }
+
+    .gypsum-lighting-item h3 {
+        font-size: 11px;
+    }
+
+    .gypsum-lighting-item p {
+        font-size: 9px;
+    }
+
+    .gypsum-lighting-note {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .gypsum-lighting-note p {
+        font-size: 9px;
+    }
+
+
+    /* Materials */
+
+    .gypsum-material-layout {
+        gap: 25px;
+    }
+
+    .gypsum-material-image img {
+        height: 260px;
+    }
+
+    .gypsum-material-item {
+        gap: 12px;
+        padding: 13px;
+    }
+
+    .gypsum-material-item > span {
+        width: 32px;
+        height: 32px;
+        font-size: 9px;
+    }
+
+    .gypsum-material-item h3 {
+        font-size: 11px;
+    }
+
+    .gypsum-material-item p {
+        font-size: 9px;
+    }
+
+    .gypsum-board-types {
+        padding: 22px 14px;
+        margin-top: 35px;
+    }
+
+    .gypsum-board-types > h3 {
+        font-size: 19px;
+    }
+
+    .gypsum-board-type-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .gypsum-board-type-grid > div {
+        padding: 17px 9px;
+    }
+
+    .gypsum-board-type-grid h4 {
+        font-size: 10px;
+    }
+
+    .gypsum-board-type-grid p {
+        font-size: 9px;
+    }
+
+    .gypsum-small-note {
+        font-size: 9px;
+    }
+
+
+    /* Rooms */
+
+    .gypsum-room-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+    }
+
+    .gypsum-room-card {
+        border-radius: 12px;
+    }
+
+    .gypsum-room-card img {
+        height: 135px;
+    }
+
+    .gypsum-room-card > div {
+        padding: 13px;
+    }
+
+    .gypsum-room-card h3 {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .gypsum-room-card p {
+        font-size: 9px;
+        line-height: 1.7;
+    }
+
+
+    /* Process */
+
+    .gypsum-process-timeline::before {
+        left: 19px;
+    }
+
+    .gypsum-process-step {
+        gap: 14px;
+        padding-bottom: 18px;
+    }
+
+    .gypsum-process-number {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        font-size: 10px;
+    }
+
+    .gypsum-process-content {
+        padding: 15px;
+    }
+
+    .gypsum-process-content h3 {
+        font-size: 11px;
+    }
+
+    .gypsum-process-content p {
+        font-size: 9px;
+    }
+
+
+    /* Pros and Cons */
+
+    .gypsum-pros-cons-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .gypsum-pros,
+    .gypsum-cons {
+        padding: 23px 18px;
+    }
+
+    .gypsum-pros h3,
+    .gypsum-cons h3 {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .gypsum-pros li,
+    .gypsum-cons li {
+        font-size: 10px;
+        gap: 9px;
+    }
+
+
+    /* Gallery */
+
+    .gypsum-gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 190px 135px 135px;
+        gap: 9px;
+    }
+
+    .gypsum-gallery-item {
+        border-radius: 10px;
+    }
+
+    .gypsum-gallery-disclaimer {
+        font-size: 9px;
+        line-height: 1.7;
+    }
+
+
+    /* Cost */
+
+    .gypsum-cost-layout {
+        gap: 25px;
+    }
+
+    .gypsum-cost-content h2 {
+        font-size: 27px;
+    }
+
+    .gypsum-cost-content > p {
+        font-size: 11px;
+    }
+
+    .gypsum-cost-factors {
+        gap: 9px;
+    }
+
+    .gypsum-cost-factors > div {
+        min-height: 65px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .gypsum-cost-factors i {
+        width: 30px;
+        height: 30px;
+        font-size: 11px;
+    }
+
+    .gypsum-cost-factors span {
+        font-size: 8px;
+    }
+
+
+    /* Maintenance */
+
+    .gypsum-care-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+    }
+
+    .gypsum-care-card {
+        padding: 20px 14px;
+    }
+
+    .gypsum-care-card > i {
+        font-size: 19px;
+        margin-bottom: 13px;
+    }
+
+    .gypsum-care-card h3 {
+        font-size: 11px;
+    }
+
+    .gypsum-care-card p {
+        font-size: 9px;
+    }
+
+    .gypsum-maintenance-alert {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .gypsum-maintenance-alert p {
+        font-size: 9px;
+    }
+
+
+    /* FAQ */
+
+    .gypsum-faq-layout {
+        gap: 28px;
+    }
+
+    .gypsum-faq-intro h2 {
+        font-size: 29px;
+    }
+
+    .gypsum-faq-intro > p {
+        font-size: 10px;
+    }
+
+    .gypsum-faq-help {
+        padding: 15px;
+    }
+
+    .gypsum-faq-question {
+        padding: 16px 14px;
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .gypsum-faq-answer p {
+        padding-inline: 14px;
+        font-size: 9px;
+    }
+
+    .gypsum-faq-item.active .gypsum-faq-answer p {
+        padding-bottom: 15px;
+    }
+
+    .gypsum-faq-search {
+        height: 47px;
+    }
+
+    .gypsum-faq-search input {
+        font-size: 10px;
+    }
+
+
+    /* Contact */
+
+    .gypsum-contact-section {
+        padding: 55px 0;
+    }
+
+    .gypsum-contact-card {
+        padding: 45px 18px;
+        border-radius: 18px;
+    }
+
+    .gypsum-contact-content h2 {
+        font-size: 29px;
+    }
+
+    .gypsum-contact-content > p {
+        font-size: 10px;
+    }
+
+    .gypsum-contact-actions {
+        flex-direction: column;
+    }
+
+    .gypsum-contact-details {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .gypsum-contact-details > div {
+        padding: 20px 12px;
+    }
+
+}
+
+
+/* Very small phones */
+
+@media (max-width: 360px) {
+
+    .gypsum-design-grid,
+    .gypsum-room-grid,
+    .gypsum-lighting-grid,
+    .gypsum-care-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gypsum-design-card img {
+        height: 190px;
+    }
+
+    .gypsum-room-card img {
+        height: 190px;
+    }
+
+    .gypsum-gallery-grid {
+        grid-template-rows: 160px 120px 120px;
+    }
+
+    .gypsum-hero h1 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* -------------------------
+   REDUCED MOTION ACCESSIBILITY
+------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+}

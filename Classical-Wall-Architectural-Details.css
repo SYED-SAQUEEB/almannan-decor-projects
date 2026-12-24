@@ -1,0 +1,1281 @@
+
+/* =========================================================
+   ALMANNAN DECOR
+   CLASSICAL WALL & ARCHITECTURAL DETAILS
+   Page-specific stylesheet
+   Theme: Premium Emerald | Architectural Luxury
+========================================================= */
+
+/* -------------------------
+   1. DESIGN SYSTEM
+------------------------- */
+
+:root {
+    --classical-primary: #022C22;
+    --classical-secondary: #064E3B;
+    --classical-accent: #047857;
+    --classical-green: #34D399;
+    --classical-light: #A7F3D0;
+    --classical-pale: #F0FDF4;
+
+    --classical-white: #FFFFFF;
+    --classical-cream: #FAFCFA;
+    --classical-text: #26352F;
+    --classical-muted: #68766F;
+    --classical-border: #E2EEE7;
+
+    --classical-shadow:
+        0 15px 45px rgba(2, 44, 34, 0.08);
+
+    --classical-radius: 18px;
+    --classical-container: 1200px;
+}
+
+/* -------------------------
+   2. GLOBAL PAGE STYLING
+------------------------- */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    background: var(--classical-white);
+    color: var(--classical-text);
+    font-family: 'DM Sans', 'Poppins', sans-serif;
+    line-height: 1.75;
+    overflow-x: hidden;
+}
+
+body,
+body * {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+    touch-action: manipulation;
+}
+
+section {
+    position: relative;
+    scroll-margin-top: 100px;
+}
+
+.container {
+    width: min(100% - 40px, var(--classical-container));
+    margin-inline: auto;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-heading {
+    max-width: 760px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    color: var(--classical-accent);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.section-eyebrow::before,
+.section-eyebrow::after {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--classical-green);
+}
+
+.section-heading h2 {
+    margin: 0 0 18px;
+    color: var(--classical-primary);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.section-heading p {
+    margin: 0;
+    color: var(--classical-muted);
+    font-size: 1rem;
+}
+
+/* -------------------------
+   3. PAGE HERO
+------------------------- */
+
+.page-hero {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            100deg,
+            rgba(2, 44, 34, 0.97),
+            rgba(6, 78, 59, 0.88),
+            rgba(2, 44, 34, 0.65)
+        ),
+        url('../img/classical-wall-hero.jpg') center/cover no-repeat;
+    color: var(--classical-white);
+}
+
+.page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.16;
+    background-image:
+        linear-gradient(
+            90deg,
+            transparent 49.8%,
+            rgba(167, 243, 208, 0.3) 50%,
+            transparent 50.2%
+        ),
+        linear-gradient(
+            transparent 49.8%,
+            rgba(167, 243, 208, 0.3) 50%,
+            transparent 50.2%
+        );
+    background-size: 90px 90px;
+    mask-image: linear-gradient(to right, transparent, black);
+}
+
+.page-hero::after {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    right: -160px;
+    bottom: -250px;
+    z-index: -1;
+    border: 1px solid rgba(167, 243, 208, 0.25);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(167, 243, 208, 0.035),
+        0 0 0 75px rgba(167, 243, 208, 0.025);
+}
+
+.page-hero .container {
+    position: relative;
+    z-index: 2;
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.page-hero-content {
+    max-width: 850px;
+}
+
+.page-hero .breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+}
+
+.page-hero .breadcrumb a {
+    color: var(--classical-light);
+    text-decoration: none;
+}
+
+.page-hero .breadcrumb a:hover {
+    color: var(--classical-white);
+}
+
+.page-hero h1 {
+    max-width: 850px;
+    margin: 0;
+    color: var(--classical-white);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.5rem, 5.5vw, 5rem);
+    line-height: 1.18;
+    letter-spacing: -1px;
+}
+
+.page-hero h1 span {
+    display: block;
+    margin-top: 12px;
+    color: var(--classical-light);
+}
+
+.page-hero p {
+    max-width: 650px;
+    margin: 25px 0 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 35px;
+}
+
+.hero-btn {
+    min-height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 25px;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-btn-primary {
+    background: var(--classical-green);
+    color: var(--classical-primary);
+}
+
+.hero-btn-primary:hover {
+    background: var(--classical-light);
+    transform: translateY(-3px);
+}
+
+.hero-btn-outline {
+    border-color: rgba(255, 255, 255, 0.45);
+    color: var(--classical-white);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.hero-btn-outline:hover {
+    border-color: var(--classical-light);
+    background: rgba(167, 243, 208, 0.12);
+    color: var(--classical-light);
+    transform: translateY(-3px);
+}
+
+/* -------------------------
+   4. INTRODUCTION
+------------------------- */
+
+.introduction {
+    padding: 110px 0;
+    background: var(--classical-cream);
+}
+
+.introduction-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.introduction-image {
+    position: relative;
+    min-height: 480px;
+}
+
+.introduction-image img {
+    width: 100%;
+    height: 480px;
+    display: block;
+    object-fit: cover;
+    border-radius: var(--classical-radius);
+    box-shadow: var(--classical-shadow);
+}
+
+.introduction-image::after {
+    content: "";
+    position: absolute;
+    top: 22px;
+    left: -22px;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border: 2px solid var(--classical-green);
+    border-radius: var(--classical-radius);
+}
+
+.introduction-content h2 {
+    margin: 0 0 22px;
+    color: var(--classical-primary);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+    line-height: 1.3;
+}
+
+.introduction-content p {
+    margin: 0 0 17px;
+    color: var(--classical-muted);
+}
+
+.introduction-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.introduction-point {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--classical-primary);
+    font-size: 0.91rem;
+    font-weight: 600;
+}
+
+.introduction-point i {
+    color: var(--classical-accent);
+}
+
+/* -------------------------
+   5. SERVICES OVERVIEW
+------------------------- */
+
+.services-overview {
+    padding: 105px 0;
+    background: var(--classical-white);
+}
+
+.services-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.overview-card {
+    position: relative;
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 28px;
+    overflow: hidden;
+    border: 1px solid var(--classical-border);
+    border-radius: var(--classical-radius);
+    background: var(--classical-white);
+    text-decoration: none;
+    box-shadow: 0 8px 25px rgba(2, 44, 34, 0.035);
+    transition: transform 0.35s ease, box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+.overview-card::before {
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    top: -65px;
+    right: -65px;
+    border-radius: 50%;
+    background: var(--classical-pale);
+    transition: transform 0.4s ease;
+}
+
+.overview-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(4, 120, 87, 0.35);
+    box-shadow: var(--classical-shadow);
+}
+
+.overview-card:hover::before {
+    transform: scale(1.6);
+}
+
+.overview-card-number {
+    position: relative;
+    z-index: 1;
+    color: var(--classical-accent);
+    font-family: 'Cinzel', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.overview-card h3 {
+    position: relative;
+    z-index: 1;
+    margin: 25px 0 8px;
+    color: var(--classical-primary);
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    line-height: 1.45;
+}
+
+.overview-card p {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    color: var(--classical-muted);
+    font-size: 0.9rem;
+}
+
+.overview-card-arrow {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    color: var(--classical-accent);
+    transition: transform 0.3s ease;
+}
+
+.overview-card:hover .overview-card-arrow {
+    transform: translate(4px, -4px);
+}
+
+/* -------------------------
+   6. SERVICE DETAIL SECTIONS
+------------------------- */
+
+.service-detail {
+    padding: 105px 0;
+    background: var(--classical-cream);
+}
+
+.service-detail:nth-of-type(even) {
+    background: var(--classical-white);
+}
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.service-detail.reverse .service-detail-image {
+    order: 2;
+}
+
+.service-detail.reverse .service-detail-content {
+    order: 1;
+}
+
+.service-detail-image {
+    position: relative;
+    min-width: 0;
+}
+
+.service-detail-image img {
+    width: 100%;
+    height: 440px;
+    display: block;
+    object-fit: cover;
+    border-radius: var(--classical-radius);
+    box-shadow: var(--classical-shadow);
+    transition: transform 0.5s ease;
+}
+
+.service-detail-image:hover img {
+    transform: scale(1.025);
+}
+
+.service-detail-content {
+    min-width: 0;
+}
+
+.service-number {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--classical-accent);
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.service-detail-content h2 {
+    margin: 0 0 20px;
+    color: var(--classical-primary);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 3vw, 2.65rem);
+    line-height: 1.3;
+}
+
+.service-detail-content p {
+    margin: 0 0 17px;
+    color: var(--classical-muted);
+    font-size: 0.96rem;
+}
+
+.service-detail-content h3 {
+    margin: 25px 0 12px;
+    color: var(--classical-secondary);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 20px 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.service-list li {
+    position: relative;
+    padding: 10px 12px 10px 34px;
+    border-radius: 8px;
+    background: var(--classical-pale);
+    color: var(--classical-secondary);
+    font-size: 0.88rem;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.service-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 12px;
+    top: 9px;
+    color: var(--classical-accent);
+    font-weight: 800;
+}
+
+.service-list li:hover {
+    background: #D9FBE8;
+    transform: translateX(3px);
+}
+
+.service-enquiry {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 21px;
+    border-radius: 50px;
+    background: var(--classical-primary);
+    color: var(--classical-white);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.service-enquiry:hover {
+    background: var(--classical-accent);
+    color: var(--classical-white);
+    transform: translateY(-3px);
+}
+
+/* -------------------------
+   7. MATERIALS & FINISHES
+------------------------- */
+
+.materials-finishes {
+    padding: 105px 0;
+    background:
+        linear-gradient(
+            135deg,
+            var(--classical-primary),
+            var(--classical-secondary)
+        );
+    color: var(--classical-white);
+}
+
+.materials-finishes .section-heading h2 {
+    color: var(--classical-white);
+}
+
+.materials-finishes .section-heading p {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.materials-finishes .section-eyebrow {
+    color: var(--classical-light);
+}
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.material-card {
+    padding: 28px 22px;
+    border: 1px solid rgba(167, 243, 208, 0.17);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    transition: 0.3s ease;
+}
+
+.material-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--classical-green);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.material-card i {
+    margin-bottom: 18px;
+    color: var(--classical-green);
+    font-size: 1.8rem;
+}
+
+.material-card h3 {
+    margin: 0 0 10px;
+    color: var(--classical-white);
+    font-family: 'Cinzel', serif;
+    font-size: 1.05rem;
+}
+
+.material-card p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.88rem;
+}
+
+/* -------------------------
+   8. QUALITY APPROACH
+------------------------- */
+
+.quality-approach {
+    padding: 105px 0;
+    background: var(--classical-cream);
+}
+
+.quality-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.quality-card {
+    position: relative;
+    padding: 30px 24px;
+    border: 1px solid var(--classical-border);
+    border-radius: 15px;
+    background: var(--classical-white);
+    box-shadow: 0 8px 25px rgba(2, 44, 34, 0.035);
+    transition: 0.3s ease;
+}
+
+.quality-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--classical-shadow);
+}
+
+.quality-card-number {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--classical-green);
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.quality-card h3 {
+    margin: 0 0 12px;
+    color: var(--classical-primary);
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+}
+
+.quality-card p {
+    margin: 0;
+    color: var(--classical-muted);
+    font-size: 0.9rem;
+}
+
+/* -------------------------
+   9. APPLICATIONS
+------------------------- */
+
+.applications {
+    padding: 105px 0;
+    background: var(--classical-white);
+}
+
+.applications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.application-card {
+    position: relative;
+    min-height: 210px;
+    display: flex;
+    align-items: flex-end;
+    padding: 28px;
+    overflow: hidden;
+    border-radius: var(--classical-radius);
+    background: var(--classical-secondary);
+    color: var(--classical-white);
+}
+
+.application-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.application-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(2, 44, 34, 0.95),
+        rgba(2, 44, 34, 0.05)
+    );
+}
+
+.application-card:hover img {
+    transform: scale(1.08);
+}
+
+.application-card h3 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    color: var(--classical-white);
+    font-family: 'Cinzel', serif;
+    font-size: 1.25rem;
+}
+
+/* -------------------------
+   10. FAQ
+------------------------- */
+
+.faq {
+    padding: 105px 0;
+    background: var(--classical-cream);
+}
+
+.faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq details {
+    margin-bottom: 14px;
+    overflow: hidden;
+    border: 1px solid var(--classical-border);
+    border-radius: 12px;
+    background: var(--classical-white);
+    transition: border-color 0.3s ease;
+}
+
+.faq details[open] {
+    border-color: rgba(4, 120, 87, 0.45);
+    box-shadow: 0 8px 25px rgba(2, 44, 34, 0.045);
+}
+
+.faq summary {
+    position: relative;
+    padding: 20px 55px 20px 22px;
+    color: var(--classical-primary);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 22px;
+    color: var(--classical-accent);
+    font-size: 1.5rem;
+    font-weight: 400;
+    transform: translateY(-50%);
+}
+
+.faq details[open] summary::after {
+    content: "−";
+}
+
+.faq details p {
+    margin: 0;
+    padding: 0 22px 22px;
+    color: var(--classical-muted);
+    font-size: 0.94rem;
+}
+
+/* -------------------------
+   11. FINAL CTA
+------------------------- */
+
+.final-cta {
+    position: relative;
+    padding: 100px 0;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            120deg,
+            rgba(2, 44, 34, 0.97),
+            rgba(6, 78, 59, 0.94)
+        );
+    color: var(--classical-white);
+    text-align: center;
+}
+
+.final-cta::before,
+.final-cta::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(167, 243, 208, 0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.final-cta::before {
+    top: -180px;
+    left: -100px;
+}
+
+.final-cta::after {
+    right: -100px;
+    bottom: -200px;
+}
+
+.final-cta .container {
+    position: relative;
+    z-index: 1;
+}
+
+.final-cta h2 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: var(--classical-white);
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.3;
+}
+
+.final-cta p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.final-cta .hero-actions {
+    justify-content: center;
+}
+
+/* -------------------------
+   12. IMAGE & CONTENT HELPERS
+------------------------- */
+
+.service-detail img,
+.introduction-image img,
+.application-card img {
+    background: var(--classical-pale);
+}
+
+.service-detail img,
+.introduction-image img {
+    object-position: center;
+}
+
+.service-detail,
+.introduction,
+.services-overview,
+.materials-finishes,
+.quality-approach,
+.applications,
+.faq,
+.final-cta {
+    overflow: hidden;
+}
+
+/* -------------------------
+   13. ACCESSIBILITY
+------------------------- */
+
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--classical-green);
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 9999;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: var(--classical-primary);
+    color: white;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+/* -------------------------
+   14. TABLET RESPONSIVE
+------------------------- */
+
+@media (max-width: 1024px) {
+    .section-padding {
+        padding: 80px 0;
+    }
+
+    .introduction-grid,
+    .service-detail-grid {
+        gap: 40px;
+    }
+
+    .service-detail-image img {
+        height: 390px;
+    }
+
+    .materials-grid,
+    .quality-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .services-overview-grid {
+        gap: 16px;
+    }
+}
+
+/* -------------------------
+   15. MOBILE RESPONSIVE
+------------------------- */
+
+@media (max-width: 767px) {
+    html {
+        scroll-padding-top: 80px;
+    }
+
+    .container {
+        width: min(100% - 32px, var(--classical-container));
+    }
+
+    .section-padding,
+    .introduction,
+    .services-overview,
+    .service-detail,
+    .materials-finishes,
+    .quality-approach,
+    .applications,
+    .faq {
+        padding: 70px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(1.75rem, 7vw, 2.35rem);
+    }
+
+    /* Hero */
+
+    .page-hero {
+        min-height: 610px;
+        min-height: 82svh;
+        align-items: center;
+        background-position: 60% center;
+    }
+
+    .page-hero .container {
+        padding-top: 75px;
+        padding-bottom: 80px;
+    }
+
+    .page-hero h1 {
+        font-size: clamp(2.25rem, 10vw, 3.5rem);
+        line-height: 1.2;
+    }
+
+    .page-hero p {
+        margin-top: 20px;
+        font-size: 0.94rem;
+        line-height: 1.8;
+    }
+
+    .page-hero .breadcrumb {
+        margin-bottom: 22px;
+        font-size: 0.78rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .hero-btn {
+        width: 100%;
+        min-height: 52px;
+    }
+
+    /* Introduction */
+
+    .introduction-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .introduction-image {
+        min-height: 0;
+        margin: 0 10px 10px;
+    }
+
+    .introduction-image img {
+        height: 340px;
+    }
+
+    .introduction-content h2 {
+        font-size: 2rem;
+    }
+
+    .introduction-points {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    /* Services overview */
+
+    .services-overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .overview-card {
+        min-height: 190px;
+        padding: 18px;
+    }
+
+    .overview-card h3 {
+        margin-top: 18px;
+        font-size: 1rem;
+    }
+
+    .overview-card p {
+        font-size: 0.82rem;
+    }
+
+    .overview-card-arrow {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    /* Service details */
+
+    .service-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .service-detail.reverse .service-detail-image,
+    .service-detail.reverse .service-detail-content {
+        order: initial;
+    }
+
+    .service-detail-image img {
+        height: 330px;
+    }
+
+    .service-detail-content h2 {
+        font-size: 1.9rem;
+    }
+
+    .service-detail-content p {
+        font-size: 0.92rem;
+    }
+
+    .service-list {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .service-list li {
+        padding: 9px 8px 9px 28px;
+        font-size: 0.79rem;
+    }
+
+    .service-list li::before {
+        left: 9px;
+    }
+
+    /* Materials and quality */
+
+    .materials-grid,
+    .quality-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .material-card,
+    .quality-card {
+        padding: 22px 16px;
+    }
+
+    .material-card h3,
+    .quality-card h3 {
+        font-size: 1rem;
+    }
+
+    .material-card p,
+    .quality-card p {
+        font-size: 0.83rem;
+    }
+
+    /* Applications */
+
+    .applications-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .application-card {
+        min-height: 165px;
+        padding: 18px;
+    }
+
+    .application-card h3 {
+        font-size: 1rem;
+    }
+
+    /* FAQ */
+
+    .faq summary {
+        padding: 17px 45px 17px 16px;
+        font-size: 0.91rem;
+    }
+
+    .faq summary::after {
+        right: 15px;
+    }
+
+    .faq details p {
+        padding: 0 16px 18px;
+        font-size: 0.88rem;
+    }
+
+    /* CTA */
+
+    .final-cta {
+        padding: 75px 0;
+    }
+
+    .final-cta h2 {
+        font-size: 2rem;
+    }
+
+    .final-cta p {
+        font-size: 0.92rem;
+    }
+}
+
+/* -------------------------
+   16. SMALL MOBILE
+------------------------- */
+
+@media (max-width: 380px) {
+    .container {
+        width: min(100% - 26px, var(--classical-container));
+    }
+
+    .page-hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .introduction-image img {
+        height: 280px;
+    }
+
+    .introduction-points {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-card {
+        min-height: 180px;
+        padding: 14px;
+    }
+
+    .overview-card h3 {
+        font-size: 0.92rem;
+    }
+
+    .service-detail-image img {
+        height: 270px;
+    }
+
+    .service-detail-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .service-list {
+        grid-template-columns: 1fr;
+    }
+
+    .materials-grid,
+    .quality-grid,
+    .applications-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .material-card,
+    .quality-card {
+        padding: 18px 13px;
+    }
+
+    .application-card {
+        min-height: 145px;
+        padding: 14px;
+    }
+}
+
+/* -------------------------
+   17. REDUCED MOTION
+------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

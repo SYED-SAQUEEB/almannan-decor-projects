@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALMANNAN DECOR - Expert Services</title>
+    
+    <!-- Load Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Load Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- AOS for scroll-triggered animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./assets/img/Almannan_Favicon+Logo.png"/>
+    <!-- Custom Fonts: Cinzel for headings, Poppins for body -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/services.css">
+
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-navbar" data-bs-offset="56">
+
+    <!-- Load Bootstrap JS and AOS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            AOS.init({
+                duration: 1200,
+                once: true,
+                offset: 50,
+            });
+
+            // Navbar scroll animation
+            window.addEventListener('scroll', () => {
+                const navbar = document.querySelector('.navbar');
+                if (window.scrollY > 100) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+        });
+    </script>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919545351156" id="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp text-white"></i>
+    </a>
+
+    <!-- Header & Navigation (Fixed Top Navbar) -->
+    <nav class="navbar navbar-expand-lg sticky-top" id="main-navbar">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand text-primary-dark fs-3 fw-bold d-flex align-items-center"
+   href="index.html">
+
+    <img src="./assets/img/Almannan_Favicon+Logo.png"
+         alt="ALMANNAN DECOR Logo"
+         class="navbar-logo me-2">
+
+    ALMANNAN <span class="text-accent ms-2">DECOR</span>
+
+</a>
+
+            <!-- Mobile Menu Toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-medium">
+                    <li class="nav-item"><a class="nav-link text-primary-dark" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary-dark" href="About_Us.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary-dark active" href="Services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary-dark" href="Why_Us.html">Why Choose Us</a></li> 
+                    <li class="nav-item"><a class="nav-link text-primary-dark" href="Projects.html">Project Gallery</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="contact_us.html" class="btn bg-accent text-white rounded-pill px-4 cta-button">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+<!-- Premium Services Hero Section -->
+<header id="home" class="services-hero">
+
+    <!-- Background Image -->
+    <div class="services-hero-bg">
+        <img src="assets/img/service-page...HeroBG.png"
+             alt="Premium interior ceiling and decorative wall design"
+             class="services-hero-image">
+    </div>
+
+    <!-- Emerald Overlay -->
+    <div class="services-hero-overlay"></div>
+
+    <!-- Decorative Elements -->
+    <div class="services-hero-decoration"></div>
+
+    <!-- Hero Content -->
+    <div class="container services-hero-container">
+
+        <div class="services-hero-content"
+             data-aos="fade-up"
+             data-aos-duration="1000">
+
+            <!-- Eyebrow -->
+            <div class="services-hero-label"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+                <span class="services-label-line"></span>
+
+                <span>OUR EXPERTISE & CRAFTSMANSHIP</span>
+
+            </div>
+
+            <!-- Heading -->
+            <h1 class="services-hero-title"
+                data-aos="fade-up"
+                data-aos-delay="350">
+
+                Crafting
+                <span>Luxury</span>
+                Interiors.
+
+            </h1>
+
+            <!-- Highlight Text -->
+            <p class="services-hero-subtitle"
+               data-aos="fade-up"
+               data-aos-delay="500">
+
+                Superior POP, Gypsum & Panel Craftsmanship.
+
+            </p>
+
+            <!-- Description -->
+            <p class="services-hero-description"
+               data-aos="fade-up"
+               data-aos-delay="650">
+
+                We transform visions into beautifully crafted realities
+                across Aurangabad, Maharashtra, specializing in decorative
+                finishes with modern finesse and superior materials.
+
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="services-hero-actions"
+                 data-aos="fade-up"
+                 data-aos-delay="800">
+
+                <a href="#services" class="services-hero-primary-btn">
+
+                    Explore Our Expertise
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <a href="contact_us.html" class="services-hero-secondary-btn">
+
+                    <i class="fa-regular fa-comments"></i>
+
+                    Discuss Your Project
+
+                </a>
+
+            </div>
+
+            <!-- Trust Points -->
+            <div class="services-hero-trust"
+                 data-aos="fade-up"
+                 data-aos-delay="950">
+
+                <div class="services-trust-item">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>Premium Finishes</span>
+                </div>
+
+                <div class="services-trust-divider"></div>
+
+                <div class="services-trust-item">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>Custom Designs</span>
+                </div>
+
+                <div class="services-trust-divider"></div>
+
+                <div class="services-trust-item">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>Quality Craftsmanship</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scroll Indicator -->
+    <a href="#services"
+       class="services-hero-scroll"
+       aria-label="Scroll to explore services">
+
+        <span>EXPLORE OUR SERVICES</span>
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </a>
+
+</header>
+
+
+    <!-- =====================================================
+     ALMANNAN DECOR | OUR INTERIOR SERVICES
+===================================================== -->
+
+<section id="services" class="premium-services-section">
+
+    <div class="container">
+
+        <!-- Section Introduction -->
+        <div class="premium-services-header" data-aos="fade-up">
+
+            <span class="premium-section-tag">
+                <i class="fas fa-star"></i>
+                CRAFTED WITH PRECISION
+            </span>
+
+            <h2>
+                Explore Our <span>Services</span>
+            </h2>
+
+            <p>
+                From beautifully designed ceilings to elegant wall
+                finishes and architectural details, we deliver
+                complete interior solutions that bring your vision
+                to life.
+            </p>
+
+            <div class="premium-heading-divider"></div>
+
+        </div>
+
+
+        <!-- Services List -->
+        <div class="premium-services-list">
+
+
+            <!-- SERVICE 01 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <span>01</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            CEILING SOLUTIONS
+                        </span>
+
+                        <h3>Gypsum Board False Ceiling</h3>
+
+                        <p>
+                            Redefine your ceiling with elegant gypsum
+                            designs that add depth, character and a
+                            refined finish to your interiors.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for Gypsum Board False Ceiling">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>Beautiful Ceilings. Better Interiors.</h4>
+
+                            <p>
+                                A well-designed false ceiling can
+                                transform an ordinary room into a
+                                sophisticated space. Our gypsum
+                                ceiling solutions are customized
+                                according to your interior layout,
+                                lighting requirements and design vision.
+                            </p>
+                        </div>
+
+                        <div class="premium-detail-grid">
+
+                            <div>
+                                <h5><i class="fas fa-lightbulb"></i> Design Options</h5>
+                                <ul>
+                                    <li>Modern and Minimal Ceiling Designs</li>
+                                    <li>Multi-Level False Ceilings</li>
+                                    <li>Decorative Cove Ceiling Designs</li>
+                                    <li>LED Profile Lighting Integration</li>
+                                    <li>Custom Geometric Patterns</li>
+                                    <li>POP Sheet Ceiling</li>
+                                    <li>Classic Traditional Ceiling</li>
+                                    <li>Cornice Moulding</li>
+                                    <li>Ceiling Roses</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5><i class="fas fa-house"></i> Ideal For</h5>
+                                <ul>
+                                    <li>Living Rooms</li>
+                                    <li>Bedrooms</li>
+                                    <li>Dining Areas</li>
+                                    <li>Offices and Commercial Spaces</li>
+                                    <li>Reception and Lobby Areas</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Custom designs planned according to your space and requirements.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 02 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-border-all"></i>
+                        </div>
+                        <span>02</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            GRID CEILING SYSTEMS
+                        </span>
+
+                        <h3>2×2 Grid Ceiling</h3>
+
+                        <p>
+                            A practical and organized ceiling system
+                            that delivers a clean appearance, easy
+                            maintenance and functional performance
+                            for commercial interiors.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for 2 by 2 Grid Ceiling">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>Functional Design Meets Professional Finish.</h4>
+
+                            <p>
+                                Grid ceiling systems create a structured
+                                ceiling layout using a suspended framework
+                                and ceiling panels. They are suitable for
+                                spaces that require an organized finish
+                                and convenient access to ceiling services.
+                            </p>
+                        </div>
+
+                        <div class="premium-detail-grid">
+
+                            <div>
+                                <h5><i class="fas fa-list-check"></i> Available Systems</h5>
+                                <ul>
+                                    <li>Acoustic Ceiling</li>
+                                    <li>Suspended Ceiling</li>
+                                    <li>Mineral Fiber Grid Ceiling</li>
+                                    <li>T-Grid Ceiling System</li>
+                                    <li>Armstrong Ceiling (2×2)</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5><i class="fas fa-building"></i> Ideal For</h5>
+                                <ul>
+                                    <li>Corporate Offices</li>
+                                    <li>Hospitals and Clinics</li>
+                                    <li>Educational Institutions</li>
+                                    <li>Commercial Establishments</li>
+                                    <li>Workspaces and Showrooms</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Grid configurations and panel selections based on project requirements.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 03 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-grip-horizontal"></i>
+                        </div>
+                        <span>03</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            MODERN CEILING FINISHES
+                        </span>
+
+                        <h3>PVC Ceiling</h3>
+
+                        <p>
+                            Give your interiors a neat and contemporary
+                            appearance with decorative PVC ceiling
+                            panels available in different styles
+                            and finishes.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for PVC Ceiling">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>A Clean Look with Versatile Designs.</h4>
+
+                            <p>
+                                PVC ceiling panels offer a versatile
+                                option for decorative ceiling finishes.
+                                Choose from different patterns and
+                                surface appearances to complement
+                                your interior design.
+                            </p>
+                        </div>
+
+                        <div class="premium-detail-grid">
+
+                            <div>
+                                <h5><i class="fas fa-palette"></i> Design Options</h5>
+                                <ul>
+                                    <li>Decorative PVC Panels</li>
+                                    <li>Wooden Finish PVC Panels</li>
+                                    <li>Modern Ceiling Patterns</li>
+                                    <li>Different Panel Colours</li>
+                                    <li>Customized Arrangements</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5><i class="fas fa-house"></i> Ideal For</h5>
+                                <ul>
+                                    <li>Residential Interiors</li>
+                                    <li>Kitchens</li>
+                                    <li>Bathrooms (suitable product selection)</li>
+                                    <li>Shops and Commercial Spaces</li>
+                                    <li>Balcony Ceiling Areas</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Panel selection and installation planned for the intended space.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 04 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-columns"></i>
+                        </div>
+                        <span>04</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            DECORATIVE WALL SOLUTIONS
+                        </span>
+
+                        <h3>Wall Paneling</h3>
+
+                        <p>
+                            Turn plain walls into beautiful design
+                            features with modern decorative panels,
+                            rich textures and stylish architectural
+                            patterns.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for Wall Paneling">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>Walls That Make a Statement.</h4>
+
+                            <p>
+                                Decorative wall paneling adds texture,
+                                visual depth and personality to your
+                                interiors. Select a panel style that
+                                complements your furniture, lighting
+                                and overall interior theme.
+                            </p>
+                        </div>
+
+                        <div class="premium-panel-types">
+
+                            <div class="premium-panel-type">
+                                <span>01</span>
+                                <h5>WPC Panels</h5>
+                                <p>Decorative panels for contemporary wall finishes.</p>
+                            </div>
+
+                            <div class="premium-panel-type">
+                                <span>02</span>
+                                <h5>Fluted Panels</h5>
+                                <p>Vertical linear textures for a refined appearance.</p>
+                            </div>
+
+                            <div class="premium-panel-type">
+                                <span>03</span>
+                                <h5>Louvers</h5>
+                                <p>Stylish linear elements for decorative interiors.</p>
+                            </div>
+
+                            <div class="premium-panel-type">
+                                <span>04</span>
+                                <h5>Charcoal Panels</h5>
+                                <p>Distinctive decorative panels for feature walls.</p>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Also available: PVC panels, PU decorative panels, TV unit back panels and UV marble sheets.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 05 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <span>05</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            CLASSICAL ARCHITECTURAL WORK
+                        </span>
+
+                        <h3>Classical Wall & Architectural Details</h3>
+
+                        <p>
+                            Bring timeless elegance to your interiors
+                            with decorative mouldings, classical
+                            profiles and architectural elements
+                            inspired by traditional design.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for Classical Wall and Architectural Details">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>Classic Details. Exceptional Character.</h4>
+
+                            <p>
+                                Architectural detailing gives walls
+                                and interior spaces a distinctive
+                                identity. From decorative wall frames
+                                to elegant columns and arches, every
+                                element contributes to a sophisticated
+                                and thoughtfully designed interior.
+                            </p>
+                        </div>
+
+                        <div class="premium-architecture-grid">
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-border-style"></i>
+                                <span>Wainscoting</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-vector-square"></i>
+                                <span>Picture Frame Moulding</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-grip-lines-vertical"></i>
+                                <span>Pilasters</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-shapes"></i>
+                                <span>3D Wall Design</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-columns"></i>
+                                <span>Columns & Capitals</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-cubes"></i>
+                                <span>Corbels & Brackets</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-door-open"></i>
+                                <span>Door Surrounds</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-archway"></i>
+                                <span>Arch Moulding</span>
+                            </div>
+
+                            <div class="premium-architecture-item">
+                                <i class="fas fa-square-full"></i>
+                                <span>Niches & Alcoves</span>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Decorative details designed to complement your preferred architectural style.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 06 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-trowel"></i>
+                        </div>
+                        <span>06</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            WALL & CEILING FINISHES
+                        </span>
+
+                        <h3>Gypsum & POP Plaster</h3>
+
+                        <p>
+                            Achieve smooth and refined interior
+                            surfaces with professional plastering
+                            and punning solutions for walls
+                            and ceilings.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for Gypsum and POP Plaster">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>The Perfect Base for Beautiful Interiors.</h4>
+
+                            <p>
+                                Proper plastering and punning help
+                                create an even surface for interior
+                                finishing. Our solutions are selected
+                                according to the surface condition
+                                and project requirements.
+                            </p>
+                        </div>
+
+                        <div class="premium-detail-grid">
+
+                            <div>
+                                <h5><i class="fas fa-tools"></i> Our Services</h5>
+                                <ul>
+                                    <li>POP Punning</li>
+                                    <li>Gypsum Punning</li>
+                                    <li>POP Wall Plaster</li>
+                                    <li>Wall Punning</li>
+                                    <li>Ceiling Punning</li>
+                                    <li>Wall POP (Direct on Brick)</li>
+                                    <li>Flooring POP Work</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5><i class="fas fa-check-circle"></i> Key Benefits</h5>
+                                <ul>
+                                    <li>Smoother Wall Surfaces</li>
+                                    <li>Refined Interior Finishes</li>
+                                    <li>Suitable Surface Preparation</li>
+                                    <li>Ready for Further Decoration</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            The appropriate material and finish are selected for each surface.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 07 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-grip-lines-vertical"></i>
+                        </div>
+                        <span>07</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            SPACE DIVISION SOLUTIONS
+                        </span>
+
+                        <h3>Wall Partition</h3>
+
+                        <p>
+                            Organize your interiors more effectively
+                            with modern partition systems that
+                            help create separate and functional
+                            spaces without traditional full-wall
+                            construction.
+                        </p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for Wall Partition">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-intro">
+                            <h4>Smarter Space Planning Starts Here.</h4>
+
+                            <p>
+                                Partition systems provide flexible
+                                ways to divide interior spaces for
+                                privacy, organization and better
+                                space utilization. The right system
+                                depends on the intended use and
+                                site requirements.
+                            </p>
+                        </div>
+
+                        <div class="premium-detail-grid">
+
+                            <div>
+                                <h5><i class="fas fa-list-check"></i> Partition Types</h5>
+                                <ul>
+                                    <li>Gypsum Partition</li>
+                                    <li>Cement Board Partition</li>
+                                    <li>Aerocon Wall Panel Partition</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h5><i class="fas fa-building"></i> Ideal For</h5>
+                                <ul>
+                                    <li>Office Cabins</li>
+                                    <li>Meeting Rooms</li>
+                                    <li>Commercial Interiors</li>
+                                    <li>Residential Room Divisions</li>
+                                    <li>Workspaces and Showrooms</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Partition material and configuration selected according to project needs.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SERVICE 08 -->
+            <article class="premium-service-item" data-aos="fade-up">
+
+                <div class="premium-service-heading">
+
+                    <div class="premium-service-visual">
+                        <div class="premium-service-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <span>08</span>
+                    </div>
+
+                    <div class="premium-service-content">
+
+                        <span class="premium-service-category">
+                            PRECISION CUTTING
+                        </span>
+
+                        <h3>Cutting, Groove & Light Work</h3>
+
+                        <p>Clean grooves and accurate cut-outs for lighting, grills and curtains.</p>
+
+                    </div>
+
+                    <button class="premium-service-toggle"
+                            type="button"
+                            aria-expanded="false"
+                            aria-label="Show details for Cutting, Groove and Light Work">
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="premium-service-details">
+
+                    <div class="premium-service-details-inner">
+
+                        <div class="premium-detail-grid">
+<div><h5>Grooves and Fittings</h5><ul><li>Ceiling Groove</li><li>Wall Groove</li><li>Skirting Groove</li><li>Kitchen Groove</li><li>CNC Installation</li><li>Curtain Pelmet</li></ul></div>
+<div><h5>Lighting and Cut-outs</h5><ul><li>LED Profile Light Cutting</li><li>Light Glass Installation</li><li>Spot Light Cutting</li><li>Tube Light Cutting</li><li>A.C. Grill Cutting</li></ul></div>
+</div>
+
+                        <div class="premium-service-note">
+                            <i class="fas fa-check-circle"></i>
+                            Cutting layout planned around your lighting design.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- Bottom CTA -->
+        <div class="premium-services-cta" data-aos="fade-up">
+
+            <div class="premium-cta-decoration"></div>
+
+            <div class="premium-cta-text">
+
+                <span>YOUR SPACE, OUR EXPERTISE</span>
+
+                <h3>Let's Create Something Exceptional.</h3>
+
+                <p>
+                    Have a specific design in mind? Share your ideas
+                    with us and let's discuss the right solution
+                    for your interior project.
+                </p>
+
+            </div>
+
+            <div class="premium-cta-buttons">
+
+                <a href="#contact" class="premium-cta-primary">
+                    Get in Touch
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="https://wa.me/919545351156"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="premium-cta-whatsapp">
+
+                    <i class="fab fa-whatsapp"></i>
+                    Chat on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     END OUR SERVICES SECTION
+===================================================== -->
+
+    <!-- Our Proven Process Section -->
+    <section id="process" class="py-5 py-md-5 bg-light">
+        <div class="container text-center">
+            <h2 class="display-4 fw-bold text-primary-dark mb-5 animated-heading" data-aos="fade-down">Our Proven Process</h2>
+            
+            <div class="row g-4">
+                <!-- Step 1 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-right" data-aos-delay="200">
+                    <div class="card h-100 p-4 border-0 shadow-sm step-card">
+                        <div class="bg-accent text-white rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3 step-number">
+                            1
+                        </div>
+                        <h3 class="h5 fw-bold text-primary-dark">Consult & Design</h3>
+                        <p class="card-text text-secondary">Detailed site survey, material selection (WPC, POP, Gypsum), and 3D visualization.</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-right" data-aos-delay="400">
+                    <div class="card h-100 p-4 border-0 shadow-sm step-card">
+                        <div class="bg-accent text-white rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3 step-number">
+                            2
+                        </div>
+                        <h3 class="h5 fw-bold text-primary-dark">Precision Cutting</h3>
+                        <p class="card-text text-secondary">Factory-level cutting for all panels, grooves, and custom lighting profiles (LED, Spot).</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-right" data-aos-delay="600">
+                    <div class="card h-100 p-4 border-0 shadow-sm step-card">
+                        <div class="bg-accent text-white rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3 step-number">
+                            3
+                        </div>
+                        <h3 class="h5 fw-bold text-primary-dark">Expert Installation</h3>
+                        <p class="card-text text-secondary">Seamless installation by specialized craftsmen with daily quality control checks.</p>
+                    </div>
+                </div>
+                <!-- Step 4 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-right" data-aos-delay="800">
+                    <div class="card h-100 p-4 border-0 shadow-sm step-card">
+                        <div class="bg-accent text-white rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3 step-number">
+                            4
+                        </div>
+                        <h3 class="h5 fw-bold text-primary-dark">Final Handover</h3>
+                        <p class="card-text text-secondary">Final walkthrough, meticulous site cleanup, and warranty documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Projects Gallery -->
+    <section id="portfolio" class="py-5 py-md-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-4 fw-bold text-primary-dark mb-4 animated-heading" data-aos="fade-down">Our Recent Masterpieces</h2>
+                    <p class="lead text-secondary" data-aos="fade-down" data-aos-delay="200">
+                        A selection of high-end projects showcasing our superior craftsmanship in Aurangabad.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="row g-4" id="project-grid">
+                <!-- Project 1 (Residential) -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+                        <img src="assets/img/Elite Apartment Ceiling.jpg" class="card-img-top project-image" alt="Luxury apartment interior with focus on ceiling work">
+                        <div class="card-body text-center bg-white">
+                            <h4 class="h5 fw-bold text-primary-dark">Elite Apartment Ceiling</h4>
+                            <p class="card-text text-secondary">Gypsum False Ceiling & Cove Lighting</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 (Commercial) -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="450">
+                    <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+                        <img src="assets/img/img6.jpeg" class="card-img-top project-image" alt="Modern corporate office with paneling and partitions">
+                        <div class="card-body text-center bg-white">
+                            <h4 class="h5 fw-bold text-primary-dark">Corporate Office Partition</h4>
+                            <p class="card-text text-secondary">Aerocon Partitions & WPC Paneling</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 (Residential) -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+                        <img src="assets/img/img10.jpeg" class="card-img-top project-image" alt="Villa lounge with intricate ceiling work">
+                        <div class="card-body text-center bg-white">
+                            <h4 class="h5 fw-bold text-primary-dark">Luxury Villa Living Room</h4>
+                            <p class="card-text text-secondary">Intricate POP Ceiling Moulding</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+  
+
+    
+<!-- About ALMANNAN DECOR Section -->
+   
+<!-- About / Craftsmanship Section -->
+<section id="about" class="craftsmanship-section">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="craftsmanship-heading text-center"
+             data-aos="fade-up">
+
+            <span class="craftsmanship-eyebrow">
+                <span></span>
+                ABOUT ALMANNAN DECOR
+                <span></span>
+            </span>
+
+            <h2 class="craftsmanship-title">
+                The Craftsmanship
+                <span>Behind Luxury.</span>
+            </h2>
+
+            <p class="craftsmanship-intro">
+                Our dedication to detail and use of premium materials
+                defines every project we undertake.
+            </p>
+
+        </div>
+
+
+        <!-- Main Content -->
+        <div class="row align-items-center g-4 g-lg-5 craftsmanship-row">
+
+            <!-- Image Column -->
+            <div class="col-lg-6"
+                 data-aos="fade-right"
+                 data-aos-duration="1000">
+
+                <div class="craftsmanship-image-wrapper">
+
+                    <div class="craftsmanship-image-frame"></div>
+
+                    <img src="./assets/img/service-page...HeroBG.png"
+                         alt="Elegant interior craftsmanship by ALMANNAN DECOR"
+                         class="craftsmanship-image">
+
+                    <!-- Image Label -->
+                    <div class="craftsmanship-image-label">
+
+                        <div class="craftsmanship-label-icon">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+
+                        <div>
+                            <span>OUR COMMITMENT</span>
+                            <h4>Quality in Every Detail</h4>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Text Column -->
+            <div class="col-lg-6"
+                 data-aos="fade-left"
+                 data-aos-duration="1000">
+
+                <div class="craftsmanship-content">
+
+                    <span class="craftsmanship-small-heading">
+                        DESIGN. CRAFT. PERFECTION.
+                    </span>
+
+                    <h3 class="craftsmanship-subtitle">
+                        Turning Everyday Spaces
+                        <span>Into Timeless Interiors.</span>
+                    </h3>
+
+                    <p class="craftsmanship-paragraph">
+                        Established in Aurangabad, ALMANNAN DECOR is
+                        dedicated to quality, creativity and reliable
+                        interior craftsmanship. We specialize in
+                        decorative interior solutions including Gypsum,
+                        POP, WPC and beautifully designed ceiling work.
+                    </p>
+
+                    <p class="craftsmanship-paragraph">
+                        From the initial design consultation to the
+                        final finishing details, we focus on precision,
+                        durability and aesthetics. Our approach is simple:
+                        create interiors that reflect your vision and
+                        bring lasting elegance to your space.
+                    </p>
+
+
+                    <!-- Craftsmanship Features -->
+                    <div class="craftsmanship-features">
+
+                        <div class="craftsmanship-feature">
+                            <span class="craftsmanship-feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                Premium Material Selection
+                            </span>
+                        </div>
+
+                        <div class="craftsmanship-feature">
+                            <span class="craftsmanship-feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                Precision & Fine Finishing
+                            </span>
+                        </div>
+
+                        <div class="craftsmanship-feature">
+                            <span class="craftsmanship-feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                Customized Interior Solutions
+                            </span>
+                        </div>
+
+                        <div class="craftsmanship-feature">
+                            <span class="craftsmanship-feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                Dedicated Project Support
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CTA -->
+                    <div class="craftsmanship-action">
+
+                        <a href="contact_us.html"
+                           class="craftsmanship-btn">
+
+                            Schedule a Consultation
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+    <!-- =========================================================
+     CONTACT SECTION
+========================================================= -->
+
+<section id="contact" class="contact-section py-5 py-md-5 overflow-hidden">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="row justify-content-center text-center mb-5">
+
+            <div class="col-lg-8">
+
+                <span class="contact-eyebrow" data-aos="fade-down">
+                    <span></span>
+                    GET IN TOUCH
+                    <span></span>
+                </span>
+
+                <h2 class="contact-title display-4 fw-bold animated-heading"
+                    data-aos="fade-down">
+
+                    Let's Discuss Your
+                    <span>Dream Interior.</span>
+
+                </h2>
+
+                <p class="contact-description lead"
+                   data-aos="fade-down"
+                   data-aos-delay="150">
+
+                    Have a project in mind? Connect with our team and let's
+                    create a space that reflects your style, comfort and vision.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contact Information -->
+        <div class="row justify-content-center">
+
+            <div class="col-lg-10"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+                <div class="contact-main-card">
+
+                    <div class="row g-0">
+
+                        <!-- Left Content -->
+                        <div class="col-lg-5">
+
+                            <div class="contact-info-panel">
+
+                                <span class="contact-panel-label">
+                                    ALMANNAN DECOR
+                                </span>
+
+                                <h3>
+                                    We'd Love To
+                                    <span>Hear From You.</span>
+                                </h3>
+
+                                <p>
+                                    Whether you are planning a new interior
+                                    project or upgrading your existing space,
+                                    our team is ready to assist you.
+                                </p>
+
+                                <div class="contact-panel-divider"></div>
+
+                                <div class="contact-working-info">
+
+                                    <i class="fas fa-clock"></i>
+
+                                    <div>
+                                        <strong>Working Hours</strong>
+                                        <span>Monday – Saturday</span>
+                                        <span>9:00 AM – 7:00 PM</span>
+                                    </div>
+
+                                </div>
+
+                                <a href="https://wa.me/919545351156"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="contact-whatsapp-btn">
+
+                                    <i class="fab fa-whatsapp"></i>
+                                    Chat With Us
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Right Contact Details -->
+                        <div class="col-lg-7">
+
+                            <div class="contact-details-panel">
+
+                                <h3 class="contact-details-heading">
+                                    Contact Information
+                                </h3>
+
+                                <p class="contact-details-intro">
+                                    Reach us through any of the following
+                                    contact details.
+                                </p>
+
+
+                                <!-- Address -->
+                                <a href="https://www.google.com/maps/search/?api=1&query=Lane+No+5+Kailas+Nagar+Near+Balasaheb+Thakare+Chowk+Mondha+Road+Aurangabad+Maharashtra"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="contact-info-item">
+
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+
+                                    <div class="contact-info-text">
+
+                                        <span>OUR STUDIO</span>
+
+                                        <strong>
+                                            Lane No 5, Kailas Nagar, Near
+                                            Balasaheb Thakare Chowk,
+                                            Mondha Road, Aurangabad,
+                                            Maharashtra, India
+                                        </strong>
+
+                                    </div>
+
+                                    <i class="fas fa-arrow-up-right-from-square contact-item-arrow"></i>
+
+                                </a>
+
+
+                                <!-- Phone -->
+                                <a href="tel:+919545351156"
+                                   class="contact-info-item">
+
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+
+                                    <div class="contact-info-text">
+
+                                        <span>CALL US</span>
+
+                                        <strong>
+                                            +91 95453 51156
+                                        </strong>
+
+                                    </div>
+
+                                    <i class="fas fa-arrow-up-right-from-square contact-item-arrow"></i>
+
+                                </a>
+
+
+                                <!-- Email -->
+                                <a href="mailto:almannan.decor@gmail.com"
+                                   class="contact-info-item">
+
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+
+                                    <div class="contact-info-text">
+
+                                        <span>EMAIL US</span>
+
+                                        <strong>
+                                            almannan.decor@gmail.com
+                                        </strong>
+
+                                    </div>
+
+                                    <i class="fas fa-arrow-up-right-from-square contact-item-arrow"></i>
+
+                                </a>
+
+
+                                <!-- Map -->
+                                <div class="contact-map-wrapper">
+
+                                    <iframe
+                                        src="https://www.google.com/maps?q=Lane%20No%205%2C%20Kailas%20Nagar%2C%20Mondha%20Road%2C%20Aurangabad%2C%20Maharashtra&output=embed"
+                                        width="100%"
+                                        height="260"
+                                        style="border:0;"
+                                        allowfullscreen
+                                        loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"
+                                        title="ALMANNAN DECOR Location">
+                                    </iframe>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     ALMANNAN DECOR - MAIN FOOTER
+=========================================== -->
+
+<footer id="main-footer" class="site-footer" data-aos="fade-up">
+
+    <div class="footer-container">
+
+        <!-- Footer Main Content -->
+        <div class="footer-grid">
+
+            <!-- Column 1: Brand Information -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    ALMANNAN <span>DECOR</span>
+                </a>
+
+                <p class="footer-description">
+                    Transforming spaces with thoughtful designs,
+                    quality craftsmanship and reliable interior
+                    finishing solutions. Your vision, our commitment.
+                </p>
+
+                <div class="footer-brand-tagline">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Creating Spaces That Inspire.</span>
+                </div>
+
+            </div>
+
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-links">
+
+                <h3 class="footer-heading">Quick Links</h3>
+
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="About_Us.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Services.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Our Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Why_Us.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Why Choose Us
+                        </a>
+                    </li>
+
+                     <li>
+                        <a href="Projects.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Project Gallery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact_us.html">
+                            <i class="fa-solid fa-angle-right"></i>
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <!-- Column 3: Contact Information -->
+            <div class="footer-contact">
+
+                <h3 class="footer-heading">Get In Touch</h3>
+
+                <ul>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+
+                        <div>
+                            <strong>Our Location</strong>
+                            <p>Aurangabad, Maharashtra, India</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </span>
+
+                        <div>
+                            <strong>Call Us</strong>
+                            <a href="tel:+919545351156">
+                                +91 95453 51156
+                            </a>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+
+                        <div>
+                            <strong>Email Us</strong>
+                            <a href="mailto:almannan.decor@gmail.com">
+                                almannan.decor@gmail.com
+                            </a>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="footer-contact-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </span>
+
+                        <div>
+                            <strong>Working Hours</strong>
+                            <p>Monday - Saturday</p>
+                            <p>9:00 AM - 7:00 PM</p>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Column 4: Social Media & WhatsApp -->
+            <div class="footer-social">
+
+                <h3 class="footer-heading">Stay Connected</h3>
+
+                <p class="footer-social-description">
+                    Have a design idea or an interior project?
+                    Connect with us and let's discuss your requirements.
+                </p>
+
+                <!-- Social Media Icons -->
+                <div class="footer-social-icons">
+
+                    <a href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/919545351156"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="mailto:almannan.decor@gmail.com"
+                       aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+
+                <!-- WhatsApp CTA -->
+                <a href="https://wa.me/919545351156"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Chat With Us
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Trust Features -->
+        <div class="footer-trust-strip">
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <span>Transparent Pricing</span>
+            </div>
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-award"></i>
+                <span>Quality Workmanship</span>
+            </div>
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-handshake"></i>
+                <span>Customer Commitment</span>
+            </div>
+
+            <div class="footer-trust-item">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Timely Coordination</span>
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                <strong>ALMANNAN DECOR.</strong>
+                All Rights Reserved.
+            </p>
+
+            <p class="footer-bottom-credit">
+    Designed & Developed with
+<!-- 2. Laptop Code -->
+<i class="fa-solid fa-laptop-code"></i>
+    by
+    <a href="https://syedsaqueeb.netlify.app/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Syed Saqueeb
+    </a>
+</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Dynamic Copyright Year -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const yearElement = document.getElementById("current-year");
+
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
+
+    });
+</script>
+<script src="assets/js/services.js"></script>
+</body>
+</html>

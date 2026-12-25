@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | ALMANNAN DECOR — Luxury Interior Design</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- AOS (same as index if desired for consistency) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./assets/img/Almannan_Favicon+Logo.png" />
+
+  <!-- Fonts: Cinzel + Poppins (exact match to main site) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main site stylesheet (navbar, footer, shared utilities) -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+  <!-- Contact page specific premium styles -->
+  <link rel="stylesheet" href="./assets/css/contact.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary-dark': '#022C22',
+            'secondary-light': '#FFFFFF',
+            'accent': '#047857',
+            'silver': '#D1FAE5',
+            'text-dark': '#022C22',
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="antialiased text-gray-800 contact-page-wrapper">
+
+  <!-- =========================================
+       HEADER & NAVIGATION (Exact match to index.html)
+  ========================================= -->
+  <header class="site-header sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
+                py-3 flex justify-between items-center">
+
+      <!-- Logo + Brand Name -->
+      <a href="index.html"
+         class="brand-logo flex items-center gap-2 sm:gap-3">
+
+        <img src="./assets/img/Almannan_Favicon+Logo.png"
+             alt="ALMANNAN DECOR Logo"
+             class="navbar-logo">
+
+        <span class="brand-name">
+          ALMANNAN
+          <span>DECOR</span>
+        </span>
+
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8 nav-links">
+
+        <a href="index.html" class="nav-link">Home</a>
+
+        <a href="About_Us.html" class="nav-link">About</a>
+
+        <a href="Services.html" class="nav-link">Services</a>
+
+        <a href="Why_Us.html" class="nav-link">Why Choose Us</a>
+
+        <a href="Projects.html" class="nav-link">Project</a>
+
+        <a href="contact_us.html" class="nav-contact-btn">
+          Contact Us
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button"
+              class="mobile-menu-toggle md:hidden"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu">
+
+        <i class="fa-solid fa-bars"></i>
+
+      </button>
+
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-menu" class="mobile-navigation md:hidden">
+
+      <a href="index.html" class="mobile-nav-link">Home</a>
+
+      <a href="About_Us.html" class="mobile-nav-link">About</a>
+
+      <a href="Services.html" class="mobile-nav-link">Services</a>
+
+      <a href="Why_Us.html" class="mobile-nav-link">Why Choose Us</a>
+
+      <a href="Projects.html" class="mobile-nav-link">Project</a>
+
+      <a href="contact_us.html" class="mobile-nav-contact">
+        Contact Us
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- Floating WhatsApp Button (same as index) -->
+  <a href="https://wa.me/919545351156"
+     id="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat with us on WhatsApp">
+
+    <i class="fab fa-whatsapp text-white text-3xl"></i>
+
+  </a>
+
+
+  <!-- =========================================
+     CONTACT HERO (with background image)
+========================================= -->
+<section class="contact-hero">
+
+  <!-- Background Image -->
+  <div class="contact-hero-image-wrapper">
+    <img 
+      src="./assets/img/Hero-section-1st_try.png" 
+      alt="Luxury interior by ALMANNAN DECOR"
+      class="contact-hero-background-image"
+    >
+  </div>
+
+  <!-- Dark Emerald Overlay -->
+  <div class="contact-hero-overlay"></div>
+
+  <!-- Decorative Circles -->
+  <div class="contact-hero-deco contact-hero-deco-1" aria-hidden="true"></div>
+  <div class="contact-hero-deco contact-hero-deco-2" aria-hidden="true"></div>
+
+  <!-- Content -->
+  <div class="contact-hero-container">
+    <div class="contact-animate">
+      <div class="contact-hero-label">
+        <span class="contact-hero-label-line"></span>
+        <span>GET IN TOUCH</span>
+      </div>
+
+      <h1 class="contact-hero-title">
+        Let’s Discuss Your
+        <span>Interior Vision</span>
+      </h1>
+
+      <p class="contact-hero-subtitle">
+        Have a project in mind? Share your requirements and our team will help transform your space with expert POP craftsmanship, false ceilings and decorative wall solutions.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+  <!-- =========================================
+       CONTACT INFORMATION CARDS
+  ========================================= -->
+  <section class="contact-info-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="contact-info-grid">
+
+        <!-- Phone / WhatsApp -->
+        <div class="contact-info-card contact-animate contact-animate-delay-1">
+          <div class="contact-info-icon">
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <div>
+            <div class="contact-info-label">Call / WhatsApp</div>
+            <div class="contact-info-value">
+              <a href="tel:+919545351156">+91 95453 51156</a>
+            </div>
+            <div class="contact-info-sub">Speak with our team</div>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-info-card contact-animate contact-animate-delay-2">
+          <div class="contact-info-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div>
+            <div class="contact-info-label">Email Us</div>
+            <div class="contact-info-value">
+              <a href="mailto:almannan.decor@gmail.com">almannan.decor@gmail.com</a>
+            </div>
+            <div class="contact-info-sub">Project enquiries welcome</div>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <div class="contact-info-card contact-animate contact-animate-delay-3">
+          <div class="contact-info-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div>
+            <div class="contact-info-label">Our Location</div>
+            <div class="contact-info-value">Aurangabad, Maharashtra</div>
+            <div class="contact-info-sub">Serving residential & commercial</div>
+          </div>
+        </div>
+
+        <!-- Working Hours -->
+        <div class="contact-info-card contact-animate contact-animate-delay-4">
+          <div class="contact-info-icon">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <div>
+            <div class="contact-info-label">Working Hours</div>
+            <div class="contact-info-value">Mon – Sat · 9:00 AM – 7:00 PM</div>
+            <div class="contact-info-sub">Friday: Closed</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================================
+       MAIN CONTENT: FORM + MAP
+  ========================================= -->
+  <section class="contact-main" id="contact-form">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="contact-main-grid">
+
+        <!-- LEFT: Contact Form -->
+        <div class="contact-panel contact-animate contact-animate-delay-1">
+          <div class="contact-panel-header">
+            <div class="contact-panel-icon">
+              <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <div>
+              <h2 class="contact-panel-title">Send Us a Message</h2>
+              <p class="contact-panel-desc">Fill out the form and we’ll get back to you shortly.</p>
+            </div>
+          </div>
+
+          <div class="contact-form-body">
+            <form id="contactForm" novalidate>
+              <div class="contact-form-row">
+
+                <!-- Full Name -->
+                <div class="contact-form-group">
+                  <i class="fa-regular fa-user contact-input-icon"></i>
+                  <input
+                    type="text"
+                    id="fullName"
+                    class="contact-input"
+                    placeholder="Full Name"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+
+                <!-- Phone -->
+                <div class="contact-form-group">
+                  <i class="fa-solid fa-phone contact-input-icon"></i>
+                  <input
+                    type="tel"
+                    id="phoneNumber"
+                    class="contact-input"
+                    placeholder="Phone Number"
+                    required
+                    autocomplete="tel"
+                  />
+                </div>
+
+                <!-- Email -->
+                <div class="contact-form-group">
+                  <i class="fa-regular fa-envelope contact-input-icon"></i>
+                  <input
+                    type="email"
+                    id="emailAddress"
+                    class="contact-input"
+                    placeholder="Email Address"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+
+                <!-- Service -->
+                <div class="contact-form-group">
+                  <i class="fa-solid fa-grip contact-input-icon"></i>
+                  <select id="serviceSelect" class="contact-select" required>
+                    <option value="" selected disabled>Select Service</option>
+                    <option value="False Ceiling & POP">False Ceiling &amp; POP</option>
+                    <option value="Decorative Wall Panels">Decorative Wall Panels</option>
+                    <option value="Panels & Partitions">Panels &amp; Partitions</option>
+                    <option value="Cutting, Groove & Light Work">Cutting, Groove &amp; Light Work</option>
+                    <option value="Full Interior Design">Full Interior Design</option>
+                  </select>
+                </div>
+
+                <!-- Message -->
+                <div class="contact-form-group full textarea-group">
+                  <i class="fa-regular fa-comment-dots contact-input-icon"></i>
+                  <textarea
+                    id="messageText"
+                    class="contact-textarea"
+                    rows="4"
+                    placeholder="Your Message / Project Details"
+                    required
+                  ></textarea>
+                </div>
+
+                <!-- Submit -->
+                <div class="contact-form-group full">
+                  <button type="submit" class="contact-submit-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Send Message</span>
+                  </button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+
+<!-- RIGHT: Map -->
+<div class="contact-panel contact-animate contact-animate-delay-2">
+  <div class="contact-panel-header">
+    <div class="contact-panel-icon">
+      <i class="fa-solid fa-map-location-dot"></i>
+    </div>
+    <div>
+      <h2 class="contact-panel-title">Find Us on the Map</h2>
+      <p class="contact-panel-desc">Aurangabad, Maharashtra, India</p>
+    </div>
+  </div>
+
+  <!-- Map Container -->
+  <div class="contact-map-wrapper">
+    <iframe
+      title="ALMANNAN DECOR Location — Aurangabad, Maharashtra"
+      src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d234.50451750514128!2d75.34140552531908!3d19.87916959330835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sen!2sin!4v1767809992353!5m2!1sen!2sin"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <!-- Map Footer -->
+  <div class="contact-map-footer">
+    <div class="contact-map-address">
+      <div class="contact-map-pin">
+        <i class="fa-solid fa-location-arrow"></i>
+      </div>
+      <div>
+        <strong>ALMANNAN DECOR</strong>
+        <span>Aurangabad, Maharashtra</span>
+      </div>
+    </div>
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=ALMANNAN+DECOR+Aurangabad"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="contact-map-directions"
+    >
+      Get Directions
+      <i class="fa-solid fa-external-link-alt text-xs"></i>
+    </a>
+  </div>
+</div>
+
+      <!-- Trust Strip -->
+      <div class="contact-trust contact-animate contact-animate-delay-3">
+        <div class="contact-trust-grid">
+          <div class="contact-trust-item">
+            <i class="fa-solid fa-handshake"></i>
+            <span>Free Consultation</span>
+          </div>
+          <div class="contact-trust-item">
+            <i class="fa-solid fa-file-invoice"></i>
+            <span>Transparent Quotation</span>
+          </div>
+          <div class="contact-trust-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Timely Execution</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================================
+       FOOTER (matches main site structure)
+  ========================================= -->
+  <footer id="footer"
+      class="relative overflow-hidden bg-[#022C22] text-white pt-16 md:pt-20">
+
+    <!-- Background Effects -->
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute -top-32 -left-32 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-0 right-0 w-96 h-96 bg-green-400/10 rounded-full blur-3xl"></div>
+      <div class="absolute inset-0 opacity-[0.035]"
+           style="background-image: radial-gradient(#A7F3D0 1px, transparent 1px); background-size: 28px 28px;"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- TOP CTA -->
+      <div class="relative overflow-hidden rounded-3xl border border-emerald-300/20
+                  bg-gradient-to-r from-[#064E3B] to-[#047857]
+                  p-7 md:p-10 mb-16 shadow-2xl">
+
+        <div class="absolute -right-10 -top-16 w-56 h-56 rounded-full border border-white/10"></div>
+        <div class="absolute -right-4 -top-10 w-40 h-40 rounded-full border border-white/10"></div>
+
+        <div class="relative flex flex-col md:flex-row items-center justify-between gap-7">
+          <div class="text-center md:text-left">
+            <span class="text-green-200 text-xs md:text-sm font-bold uppercase tracking-[0.2em]">
+              Let’s Create Something Beautiful
+            </span>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mt-3 mb-3">
+              Ready to Transform Your Space?
+            </h2>
+            <p class="text-sm md:text-base text-green-50 max-w-xl leading-relaxed">
+              Let’s bring your interior vision to life with thoughtful designs, quality materials and expert craftsmanship.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+            <a href="contact_us.html"
+               class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white
+                      text-[#022C22] font-bold hover:bg-green-100 hover:scale-105 transition duration-300 shadow-lg">
+              Book a Site Visit
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="https://wa.me/919545351156"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full
+                      border border-white/40 text-white font-bold hover:bg-white/10 transition duration-300">
+              <i class="fab fa-whatsapp text-lg"></i>
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN FOOTER GRID -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14">
+
+        <!-- Brand -->
+        <div class="lg:col-span-4 text-center sm:text-left">
+          <a href="index.html" class="inline-block text-2xl md:text-3xl font-extrabold tracking-wide text-white">
+            ALMANNAN <span class="text-emerald-300">DECOR</span>
+          </a>
+          <div class="w-16 h-1 bg-emerald-400 rounded-full mt-4 mb-5 mx-auto sm:mx-0"></div>
+          <p class="text-sm text-green-100/80 leading-7 max-w-sm mx-auto sm:mx-0">
+            Creating beautiful interiors through expert POP craftsmanship, false ceiling designs, decorative wall panels and customized interior finishing solutions.
+          </p>
+          <p class="mt-5 text-sm text-emerald-200 font-semibold tracking-wide">
+            Craftsmanship That Defines Your Space.
+          </p>
+          <div class="flex justify-center sm:justify-start items-center gap-3 mt-7">
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/919545351156" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:almannan.decor@gmail.com" aria-label="Email" class="footer-social"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2 text-center sm:text-left">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About_Us.html">About Us</a></li>
+            <li><a href="Services.html">Our Services</a></li>
+            <li><a href="Projects.html">Our Projects</a></li>
+            <li><a href="contact_us.html">Contact Us</a></li>
+            <li><a href="Why_Us.html">Why Choose Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="lg:col-span-3 text-center sm:text-left">
+          <h3 class="footer-heading">Explore Services</h3>
+          <ul class="footer-list">
+            <li><a href="ceiling-services.html">Ceiling Services</a></li>
+            <li><a href="wall-surface-services.html">Wall &amp; Surface Services</a></li>
+            <li><a href="panels-partitions.html">Panels &amp; Partitions</a></li>
+            <li><a href="cutting-groove-light-work.html">Cutting, Groove &amp; Light Work</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="lg:col-span-3 text-center sm:text-left">
+          <h3 class="footer-heading">Get In Touch</h3>
+          <div class="space-y-5 mt-6">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+              <span class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+              <div>
+                <p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Our Location</p>
+                <p class="text-sm text-green-50 mt-1">Aurangabad, Maharashtra, India</p>
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+              <span class="footer-contact-icon"><i class="fas fa-phone-alt"></i></span>
+              <div>
+                <p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Call Us</p>
+                <a href="tel:+919545351156" class="text-sm text-green-50 mt-1 inline-block hover:text-emerald-300">+91 95453 51156</a>
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+              <span class="footer-contact-icon"><i class="fas fa-envelope"></i></span>
+              <div>
+                <p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Email Us</p>
+                <a href="mailto:almannan.decor@gmail.com" class="text-sm text-green-50 mt-1 inline-block break-all hover:text-emerald-300">almannan.decor@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+              <span class="footer-contact-icon"><i class="far fa-clock"></i></span>
+              <div>
+                <p class="text-xs text-emerald-200 font-semibold uppercase tracking-wider">Working Hours</p>
+                <p class="text-sm text-green-50 mt-1">Monday – Saturday</p>
+                <p class="text-sm text-green-100/70">9:00 AM – 7:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Trust Strip -->
+      <div class="border-t border-emerald-100/15 border-b border-emerald-100/15 py-7">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+          <div class="flex items-center justify-center gap-3">
+            <i class="fas fa-wallet text-emerald-300 text-xl"></i>
+            <span class="text-sm font-semibold text-green-50">Transparent Pricing</span>
+          </div>
+          <div class="flex items-center justify-center gap-3">
+            <i class="fas fa-file-invoice text-emerald-300 text-xl"></i>
+            <span class="text-sm font-semibold text-green-50">Written Quotation</span>
+          </div>
+          <div class="flex items-center justify-center gap-3">
+            <i class="fas fa-calendar-check text-emerald-300 text-xl"></i>
+            <span class="text-sm font-semibold text-green-50">Timely Execution</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="py-7 flex flex-col md:flex-row justify-between items-center gap-5 text-center md:text-left">
+        <p class="text-xs md:text-sm text-green-100/60">
+          &copy; <span id="current-year"></span>
+          <span class="font-bold text-white">ALMANNAN DECOR.</span>
+          All Rights Reserved.
+        </p>
+        <div class="flex flex-wrap justify-center items-center gap-5 text-xs md:text-sm">
+              <a href="https://syedsaqueeb.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-green-100/70 hover:text-emerald-300 transition
+                            flex items-center gap-2">
+                        <i class="fas fa-code text-emerald-300"></i>
+                        Designed & Developed by Syed Saqueeb
+                        <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Toast Notification -->
+  <div id="luxuryToast" class="luxury-toast" role="status" aria-live="polite">
+    <div class="d-flex align-items-start gap-3" style="display:flex; align-items:flex-start; gap:12px;">
+      <div id="toastIcon" class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <div style="flex:1;">
+        <div id="toastTitle" style="font-weight:700; font-size:0.9rem; color:#fff; margin-bottom:4px;">Message Sent</div>
+        <div id="toastMessage" style="font-size:0.8rem; color:rgba(209,250,229,0.85);">
+          Thank you for reaching out! We will contact you shortly.
+        </div>
+      </div>
+      <button type="button" id="closeToast" aria-label="Close notification"
+              style="background:transparent; border:none; color:rgba(255,255,255,0.7); cursor:pointer; font-size:1.1rem; line-height:1;">
+        &times;
+      </button>
+    </div>
+  </div>
+
+
+  <!-- Scripts -->
+  <script>
+    // Copyright year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+  
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const menuButton = document.getElementById("mobile-menu-button");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    if (!menuButton || !mobileMenu) return;
+
+    // Set initial accessibility state
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-controls", "mobile-menu");
+
+    function openMenu() {
+        mobileMenu.classList.add("active");
+        menuButton.setAttribute("aria-expanded", "true");
+        menuButton.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+        document.body.classList.add("menu-open");
+    }
+
+    function closeMenu() {
+        mobileMenu.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        document.body.classList.remove("menu-open");
+    }
+
+    // Toggle menu
+    menuButton.addEventListener("click", function () {
+        const isOpen = mobileMenu.classList.contains("active");
+
+        if (isOpen) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
+    });
+
+    // Close menu when a navigation link is clicked
+    mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener("click", function (event) {
+        if (
+            mobileMenu.classList.contains("active") &&
+            !mobileMenu.contains(event.target) &&
+            !menuButton.contains(event.target)
+        ) {
+            closeMenu();
+        }
+    });
+
+    // Close menu using Escape key
+    document.addEventListener("keydown", function (event) {
+        if (
+            event.key === "Escape" &&
+            mobileMenu.classList.contains("active")
+        ) {
+            closeMenu();
+            menuButton.focus();
+        }
+    });
+});
+</script>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const menuButton = document.getElementById("mobile-menu-button");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    if (!menuButton || !mobileMenu) {
+        console.error("Mobile menu elements not found!");
+        return;
+    }
+
+    function closeMenu() {
+        mobileMenu.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
+
+    menuButton.addEventListener("click", function (event) {
+        event.stopPropagation();
+
+        const isOpen = mobileMenu.classList.toggle("active");
+
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.innerHTML = isOpen
+            ? '<i class="fa-solid fa-xmark"></i>'
+            : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("click", function (event) {
+        if (
+            mobileMenu.classList.contains("active") &&
+            !mobileMenu.contains(event.target) &&
+            !menuButton.contains(event.target)
+        ) {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+    });
+});
+</script>
+
+
+  <script>
+   
+(function () {
+    const form = document.getElementById('contactForm');
+
+    const toastEl = document.getElementById('luxuryToast');
+    const toastTitle = document.getElementById('toastTitle');
+    const toastMessage = document.getElementById('toastMessage');
+    const toastIcon = document.getElementById('toastIcon');
+    const closeToastBtn = document.getElementById('closeToast');
+
+    const whatsappNumber = '919545351156';
+
+    let toastTimer = null;
+
+    function showToast(title, message, isError) {
+
+        toastTitle.textContent = title;
+        toastMessage.textContent = message;
+
+        if (isError) {
+            toastEl.classList.add('error');
+            toastIcon.innerHTML =
+                '<i class="fa-solid fa-triangle-exclamation"></i>';
+        } else {
+            toastEl.classList.remove('error');
+            toastIcon.innerHTML =
+                '<i class="fa-solid fa-check"></i>';
+        }
+
+        toastEl.classList.add('show');
+
+        clearTimeout(toastTimer);
+
+        toastTimer = setTimeout(() => {
+            toastEl.classList.remove('show');
+        }, 4500);
+    }
+
+    if (closeToastBtn) {
+        closeToastBtn.addEventListener('click', () => {
+            toastEl.classList.remove('show');
+        });
+    }
+
+    if (form) {
+
+        form.addEventListener('submit', function (e) {
+
+            e.preventDefault();
+
+            const name = document.getElementById('fullName').value.trim();
+            const phone = document.getElementById('phoneNumber').value.trim();
+            const email = document.getElementById('emailAddress').value.trim();
+            const service = document.getElementById('serviceSelect').value;
+            const message = document.getElementById('messageText').value.trim();
+
+            // Validate all fields
+            if (!name || !phone || !email || !service || !message) {
+
+                showToast(
+                    'Incomplete Form',
+                    'Please fill in all fields before sending your enquiry.',
+                    true
+                );
+
+                return;
+            }
+
+            // Validate email
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+
+                showToast(
+                    'Invalid Email',
+                    'Please enter a valid email address.',
+                    true
+                );
+
+                return;
+            }
+
+            // Validate phone number
+            const phonePattern = /^[+]?[0-9\s()-]{7,18}$/;
+
+            if (!phonePattern.test(phone)) {
+
+                showToast(
+                    'Invalid Phone Number',
+                    'Please enter a valid contact number.',
+                    true
+                );
+
+                return;
+            }
+
+            // WhatsApp enquiry message
+            const whatsappMessage = `
+*NEW ENQUIRY - ALMANNAN DECOR*
+
+Assalamualaikum!
+
+A new enquiry has been submitted through the website.
+
+*CUSTOMER DETAILS*
+
+Name: ${name}
+
+Phone: ${phone}
+
+Email: ${email}
+
+*SERVICE INTERESTED IN*
+${service}
+
+*MESSAGE / ENQUIRY*
+${message}
+
+------------------------------
+ALMANNAN DECOR
+Website Contact Form
+            `.trim();
+
+            // Create WhatsApp URL
+            const whatsappURL =
+                `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+            // Open WhatsApp
+            window.open(whatsappURL, '_blank');
+
+            // Show notification
+            showToast(
+                'Enquiry Ready!',
+                `Thank you, ${name}. Your enquiry is ready to send on WhatsApp.`,
+                false
+            );
+
+            // Reset form
+            form.reset();
+
+        });
+    }
+
+})();
+
+  </script>
+
+</body>
+</html>

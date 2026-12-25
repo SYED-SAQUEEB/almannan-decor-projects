@@ -1,0 +1,64 @@
+
+/* PVC HERO BACKGROUND IMAGE */
+.pvc-hero {
+    position: relative;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #022C22;
+}
+
+.pvc-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: url("./assets/img/pvc-ceiling-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pvc-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(2, 44, 34, 0.94) 0%,
+        rgba(2, 44, 34, 0.82) 45%,
+        rgba(2, 44, 34, 0.40) 100%
+    );
+}
+
+.pvc-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1280px;
+    margin: auto;
+    padding: 110px 32px;
+}
+
+@media (max-width: 767px) {
+    .pvc-hero {
+        min-height: 580px;
+    }
+
+    .pvc-hero-image {
+        background-position: 60% center;
+    }
+
+    .pvc-hero-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(2, 44, 34, 0.72),
+            rgba(2, 44, 34, 0.94)
+        );
+    }
+
+    .pvc-hero-content {
+        padding: 90px 20px 65px;
+    }
+}
